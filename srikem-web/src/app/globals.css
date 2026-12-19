@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-srikem-blue: #0460a9;
+  --color-srikem-blue-dark: #034880;
+  --color-srikem-blue-soft: #e8f2fa;
+  --color-srikem-gold: #f6ad21;
+  --color-srikem-gold-deep: #d9910d;
+  --color-srikem-navy: #061626;
+  --color-srikem-navy-light: #0c2640;
+  --color-canvas: #f4f6f9;
+  --color-surface: #ffffff;
+  --color-ink: #162436;
+  --color-muted: #556578;
+  --color-border-hairline: rgba(7, 26, 44, 0.09);
+
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-plus-jakarta), var(--font-inter), system-ui, sans-serif;
+  --font-editorial: var(--font-instrument-serif), Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #162436;
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: rgba(246, 173, 33, 0.28);
+  color: #061626;
+}
+
+/* Subtle dot surface utility for visual richness without clutter */
+.bg-lab-dots {
+  background-image: radial-gradient(
+    circle,
+    rgba(4, 96, 169, 0.11) 1px,
+    transparent 1px
+  );
+  background-size: 26px 26px;
+}
+
+.bg-navy-dots {
+  background-image: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.08) 1px,
+    transparent 1px
+  );
+  background-size: 28px 28px;
+}
+
+@keyframes marqueeScroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marqueeScroll 34s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
