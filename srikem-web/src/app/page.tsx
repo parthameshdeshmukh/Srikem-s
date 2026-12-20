@@ -17,15 +17,32 @@ import { TherapeuticExplorer } from "@/components/TherapeuticExplorer";
 import { ProcessTimeline } from "@/components/ProcessTimeline";
 import { CapabilitiesShowcase } from "@/components/CapabilitiesShowcase";
 import { PharmacopoeiaGuide } from "@/components/PharmacopoeiaGuide";
-import { GlobalNetwork } from "@/components/GlobalNetwork";
+import { DeferredGlobalNetwork } from "@/components/DeferredGlobalNetwork";
 import { FaqAccordion } from "@/components/FaqAccordion";
 import { Reveal } from "@/components/Reveal";
 
 export default function HomePage() {
   const featuredProducts = getFeaturedProducts();
 
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: homeFaqs.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: {
+        "@type": "Answer",
+        text: item.answer,
+      },
+    })),
+  };
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+      />
       {/* 1. PARALLAX CINEMATIC HERO */}
       <HeroSection />
 
@@ -34,10 +51,6 @@ export default function HomePage() {
 
       {/* 3. LEADERSHIP & PURPOSE — Non-repeating editorial story */}
       <section className="relative bg-surface overflow-hidden">
-        <div
-          className="pointer-events-none absolute -left-32 top-24 h-80 w-80 rounded-full bg-srikem-blue/[0.04] blur-[90px]"
-          aria-hidden="true"
-        />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 py-24 lg:py-32">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-20 items-center">
             <Reveal direction="left" className="lg:col-span-6 space-y-6">
@@ -106,6 +119,7 @@ export default function HomePage() {
                   src="/images/quality-lab.jpg"
                   alt="Precision glass vials and analytical weighing instruments representing Srikem pharmaceutical quality"
                   fill
+                  quality={72}
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                 />
@@ -353,7 +367,7 @@ export default function HomePage() {
           </Reveal>
 
           <Reveal direction="scale" delay={100}>
-            <GlobalNetwork />
+            <DeferredGlobalNetwork />
           </Reveal>
         </div>
       </section>

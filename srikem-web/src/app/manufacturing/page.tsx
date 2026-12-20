@@ -7,9 +7,12 @@ import { ProcessTimeline } from "@/components/ProcessTimeline";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Manufacturing, R&D & Quality",
+  title: "cGMP API Manufacturing & DSIR-Approved R&D | MIDC Taloja",
   description:
-    "Multi-purpose API manufacturing plant in MIDC Taloja, DSIR-approved R&D facility, and cGMP & ICH Q7 aligned quality systems at Srikem Laboratories.",
+    "Multi-purpose API manufacturing plant in MIDC Taloja, Navi Mumbai, custom & toll synthesis, DSIR-approved R&D facility, and cGMP & ICH Q7 aligned quality systems.",
+  alternates: {
+    canonical: "/manufacturing",
+  },
 };
 
 export default function ManufacturingPage() {

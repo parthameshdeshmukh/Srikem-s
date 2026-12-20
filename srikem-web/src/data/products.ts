@@ -8,6 +8,7 @@ export interface Product {
   category:
     | "Antifungal"
     | "Antihistamine"
+    | "Antiviral"
     | "Dermatology"
     | "Analgesic"
     | "Excipient"
@@ -20,6 +21,7 @@ export const productCategories = [
   "All",
   "Antifungal",
   "Antihistamine",
+  "Antiviral",
   "Dermatology",
   "Analgesic",
   "Excipient",
@@ -153,7 +155,7 @@ export const products: Product[] = [
     gradeLabel: "BP / EP",
     category: "Antihistamine",
     description:
-      "Active Pharmaceutical Ingredient available in BP and EP grades.",
+      "Piperazine-derivative antihistamine used in the treatment of drug-induced vomiting (postoperative), migraine, and motion sickness (injectable grade).",
   },
   {
     slug: "chlorcyclizine-hcl",
@@ -253,6 +255,15 @@ export const products: Product[] = [
     category: "Specialty API",
     description:
       "Active Pharmaceutical Ingredient supplied to in-house (INH) specifications.",
+  },
+  {
+    slug: "umifenovir",
+    name: "Umifenovir",
+    grades: ["INH"],
+    gradeLabel: "INH",
+    category: "Antiviral",
+    description:
+      "Antiviral Active Pharmaceutical Ingredient used for the treatment of influenza and other respiratory viruses.",
   },
 ];
 

@@ -20,8 +20,17 @@ export async function generateMetadata({
   if (!product) return { title: "Product Not Found" };
 
   return {
-    title: `${product.name} (${product.gradeLabel})`,
-    description: `${product.name} Active Pharmaceutical Ingredient manufactured by Srikem Laboratories Pvt. Ltd. in ${product.gradeLabel} specifications.`,
+    title: `${product.name} (${product.gradeLabel}) API Manufacturer in Mumbai, India`,
+    description: `${product.name} (${product.gradeLabel}) ${product.category} Active Pharmaceutical Ingredient manufactured by Srikem Laboratories Pvt. Ltd. at MIDC Taloja, Mumbai, India under cGMP & ICH Q7 guidelines.`,
+    alternates: {
+      canonical: `/products/${product.slug}`,
+    },
+    openGraph: {
+      title: `${product.name} (${product.gradeLabel}) | Srikem Laboratories`,
+      description: `${product.name} Active Pharmaceutical Ingredient supplied in ${product.gradeLabel} specifications.`,
+      url: `${companyInfo.website}/products/${product.slug}`,
+      images: ["/images/quality-lab.jpg"],
+    },
   };
 }
 
@@ -42,16 +51,51 @@ export default async function ProductDetailPage({
     .map((code) => pharmacopoeiaGuides.find((g) => g.code === code))
     .filter(Boolean);
 
+  const productUrl = `${companyInfo.website}/products/${product.slug}`;
+
   const productSchema = {
     "@context": "https://schema.org",
-    "@type": "Product",
-    name: product.name,
-    category: product.category,
-    description: product.description,
-    manufacturer: {
-      "@type": "Organization",
-      name: companyInfo.name,
-    },
+    "@graph": [
+      {
+        "@type": "Product",
+        name: product.name,
+        category: product.category,
+        description: product.description,
+        url: productUrl,
+        brand: {
+          "@type": "Brand",
+          name: companyInfo.shortName,
+        },
+        manufacturer: {
+          "@type": "Organization",
+          name: companyInfo.name,
+          url: companyInfo.website,
+        },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: companyInfo.website,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "Products",
+            item: `${companyInfo.website}/products`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: product.name,
+            item: productUrl,
+          },
+        ],
+      },
+    ],
   };
 
   return (

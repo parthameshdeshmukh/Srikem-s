@@ -126,6 +126,7 @@ export function CapabilitiesShowcase() {
               src={activeMeta.image}
               alt={activeCap.title}
               fill
+              quality={72}
               sizes="(max-width: 1024px) 100vw, 58vw"
               className="object-cover transition-transform duration-700 group-hover:scale-105"
             />

@@ -10,6 +10,7 @@ import {
   FlaskConical,
   Layers,
   Pill,
+  ShieldAlert,
   ShieldPlus,
   Sparkles,
 } from "lucide-react";
@@ -21,6 +22,7 @@ const categories = productCategories.filter((c) => c !== "All");
 const categoryIcons: Record<string, typeof Layers> = {
   Antifungal: ShieldPlus,
   Antihistamine: Pill,
+  Antiviral: ShieldAlert,
   Dermatology: Sparkles,
   Analgesic: Activity,
   Excipient: Layers,

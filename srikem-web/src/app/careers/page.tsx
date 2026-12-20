@@ -5,9 +5,12 @@ import { careerDepartments } from "@/data/knowledge";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "Careers",
+  title: "Careers | Pharma Jobs in Mumbai & MIDC Taloja",
   description:
-    "Explore career paths at Srikem Laboratories Pvt. Ltd. Submit your resume directly to info@srikem.com.",
+    "Explore career paths in API manufacturing, R&D, quality, and regulatory functions at Srikem Laboratories Pvt. Ltd. Submit your resume to info@srikem.com.",
+  alternates: {
+    canonical: "/careers",
+  },
 };
 
 const deptIcons = [Factory, FlaskConical, ShieldCheck, Globe2];

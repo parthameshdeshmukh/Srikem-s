@@ -6,11 +6,15 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { ProcessTimeline } from "@/components/ProcessTimeline";
 import { Reveal } from "@/components/Reveal";
 import { homeFaqs, pharmaGlossary } from "@/data/knowledge";
+import { products } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "Learn — API & Pharmacopoeia Guide",
+  title: "API & Pharmacopoeia Guide | BP, EP, IP, USP, JP & INH Explained",
   description:
     "Easy-to-understand guide to Active Pharmaceutical Ingredients (APIs), BP/EP/IP/USP/JP/INH pharmacopoeia grades, cGMP, ICH Q7, and how medicines begin at Srikem Laboratories.",
+  alternates: {
+    canonical: "/learn",
+  },
 };
 
 export default function LearnPage() {
@@ -210,7 +214,7 @@ export default function LearnPage() {
               href="/products"
               className="group inline-flex items-center gap-2 rounded-full bg-srikem-blue text-white px-7 py-3.5 text-sm font-semibold hover:bg-srikem-navy transition-colors"
             >
-              <span>Browse All 23 API Products</span>
+              <span>Browse All {products.length} API Products</span>
               <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>
