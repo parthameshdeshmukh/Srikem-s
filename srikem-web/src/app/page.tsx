@@ -9,7 +9,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import { companyInfo } from "@/data/company";
-import { getFeaturedProducts, products } from "@/data/products";
+import { products } from "@/data/products";
 import { homeFaqs } from "@/data/knowledge";
 import { HeroSection } from "@/components/HeroSection";
 import { MarqueeStrip } from "@/components/MarqueeStrip";
@@ -22,8 +22,6 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { Reveal } from "@/components/Reveal";
 
 export default function HomePage() {
-  const featuredProducts = getFeaturedProducts();
-
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -263,79 +261,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. FLAGSHIP API SHOWCASE */}
-      <section className="bg-surface py-24 lg:py-32">
-        <div className="mx-auto max-w-7xl px-6 lg:px-10">
-          <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-14">
-            <div className="max-w-2xl space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="h-[1.5px] w-8 bg-srikem-gold rounded-full" />
-                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-srikem-blue">
-                  Featured Molecules
-                </p>
-              </div>
-              <h2 className="font-display text-3xl sm:text-4xl font-semibold leading-[1.1] tracking-tight text-srikem-navy">
-                Flagship Active Pharmaceutical Ingredients.
-              </h2>
-            </div>
-            <Link
-              href="/products"
-              className="group inline-flex items-center gap-2 text-sm font-semibold text-srikem-blue hover:text-srikem-navy transition-colors"
-            >
-              <span>View all {products.length} products</span>
-              <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-            </Link>
-          </Reveal>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {featuredProducts.map((product, idx) => (
-              <Reveal key={product.slug} delay={idx * 55}>
-                <article className="group relative h-full rounded-2xl bg-canvas p-8 flex flex-col justify-between transition-all duration-300 hover:-translate-y-1.5 hover:bg-white hover:shadow-[0_24px_50px_rgba(6,22,38,0.09)] border border-transparent hover:border-border-hairline">
-                  <div>
-                    <div className="flex items-center justify-between gap-2 mb-5">
-                      <span className="text-[10px] font-semibold uppercase tracking-[0.18em] text-srikem-blue">
-                        {product.category}
-                      </span>
-                      <span className="text-[10px] font-mono text-srikem-navy px-2.5 py-1 rounded-full bg-white shadow-sm">
-                        {product.grades.join(" · ")}
-                      </span>
-                    </div>
-                    <h3 className="font-display text-2xl font-semibold text-srikem-navy tracking-tight group-hover:text-srikem-blue transition-colors">
-                      <Link href={`/products/${product.slug}`}>
-                        {product.name}
-                      </Link>
-                    </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-muted">
-                      {product.description}
-                    </p>
-                  </div>
-
-                  <div className="mt-8 pt-5 border-t border-border-hairline/70 flex items-center justify-between">
-                    <Link
-                      href={`/products/${product.slug}`}
-                      className="inline-flex items-center gap-1.5 text-sm font-medium text-srikem-navy hover:text-srikem-blue transition-colors"
-                    >
-                      <span>Specifications</span>
-                      <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-1" />
-                    </Link>
-                    <Link
-                      href={`/contact?product=${encodeURIComponent(
-                        product.name
-                      )}#enquiry`}
-                      className="inline-flex items-center gap-1 text-xs font-semibold uppercase tracking-[0.12em] text-srikem-blue hover:text-srikem-navy transition-colors"
-                    >
-                      <span>Enquire</span>
-                      <ArrowUpRight className="w-3.5 h-3.5" />
-                    </Link>
-                  </div>
-                </article>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* 9. INTERACTIVE GLOBAL PRESENCE WORLD MAP */}
+      {/* 7. INTERACTIVE GLOBAL PRESENCE WORLD MAP */}
       <section className="relative bg-srikem-navy text-white py-24 lg:py-32 overflow-hidden">
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-10">
           <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">

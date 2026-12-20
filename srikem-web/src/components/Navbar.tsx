@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -43,22 +43,31 @@ export function Navbar() {
   const activeHref =
     companyInfo.navigation.find((item) => isNavItemActive(item.href))?.href ?? "";
 
-  useLayoutEffect(() => {
+  useEffect(() => {
+    let rafId = 0;
     const updateIndicator = () => {
-      const container = navRef.current;
-      const activeEl = itemRefs.current[activeHref];
-      if (!container || !activeEl) {
-        setUnderline((prev) => ({ ...prev, ready: false }));
-        return;
-      }
-      const left = activeEl.offsetLeft;
-      const width = activeEl.offsetWidth;
-      setUnderline({ left, width, ready: true });
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(() => {
+        const container = navRef.current;
+        const activeEl = itemRefs.current[activeHref];
+        if (!container || !activeEl) {
+          setUnderline((prev) => ({ ...prev, ready: false }));
+          return;
+        }
+        setUnderline({
+          left: activeEl.offsetLeft,
+          width: activeEl.offsetWidth,
+          ready: true,
+        });
+      });
     };
 
     updateIndicator();
-    window.addEventListener("resize", updateIndicator);
-    return () => window.removeEventListener("resize", updateIndicator);
+    window.addEventListener("resize", updateIndicator, { passive: true });
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener("resize", updateIndicator);
+    };
   }, [activeHref, pathname]);
 
   return (

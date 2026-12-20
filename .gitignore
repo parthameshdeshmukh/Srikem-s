@@ -1,6 +1,9 @@
 # Legacy WordPress exports (kept locally, not tracked in Git)
 eps-301-redirects/
 
+# Local test suite (kept locally per project setup)
+tests/
+
 # Dependencies
 node_modules/
 srikem-web/node_modules/

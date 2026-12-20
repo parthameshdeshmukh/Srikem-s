@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
+import { Download } from "lucide-react";
 import { ProductCatalog } from "@/components/ProductCatalog";
 import { allGrades, products } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "API Products Catalogue | BP, EP, IP, USP, JP & INH Grades",
+  title: "API Products | BP, EP, IP, USP, JP & INH",
   description: `Explore Srikem Laboratories' portfolio of ${products.length} Active Pharmaceutical Ingredients (APIs) manufactured in Mumbai, India in BP, EP, IP, USP, JP, and INH specifications.`,
   alternates: {
     canonical: "/products",
@@ -44,7 +45,7 @@ export default function ProductsPage() {
               </p>
             </div>
 
-            <div className="flex flex-col items-start lg:items-end gap-3 shrink-0">
+            <div className="flex flex-col items-start lg:items-end gap-4 shrink-0">
               <div className="flex flex-wrap gap-2">
                 {allGrades.map((grade) => (
                   <span
@@ -55,9 +56,17 @@ export default function ProductsPage() {
                   </span>
                 ))}
               </div>
+              <a
+                href="/downloads/srikem-api-product-list.pdf"
+                download="Srikem-Laboratories-API-Product-List.pdf"
+                className="group inline-flex items-center gap-2 rounded-full bg-srikem-gold text-srikem-navy px-5 py-2.5 text-xs font-semibold tracking-wide hover:bg-white transition-colors shadow-[0_8px_24px_rgba(246,173,33,0.2)]"
+              >
+                <Download className="w-3.5 h-3.5 transition-transform group-hover:translate-y-0.5" />
+                <span>Download Product List (PDF)</span>
+              </a>
               <Link
                 href="/learn#pharmacopoeia"
-                className="text-xs text-srikem-gold hover:text-white underline underline-offset-4 transition-colors"
+                className="text-xs text-slate-300 hover:text-srikem-gold underline underline-offset-4 transition-colors"
               >
                 New to BP / EP / USP grades? Read the guide →
               </Link>

@@ -9,7 +9,7 @@ import { homeFaqs, pharmaGlossary } from "@/data/knowledge";
 import { products } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "API & Pharmacopoeia Guide | BP, EP, IP, USP, JP & INH Explained",
+  title: "API & Pharmacopoeia Guide (BP, EP, IP, USP)",
   description:
     "Easy-to-understand guide to Active Pharmaceutical Ingredients (APIs), BP/EP/IP/USP/JP/INH pharmacopoeia grades, cGMP, ICH Q7, and how medicines begin at Srikem Laboratories.",
   alternates: {

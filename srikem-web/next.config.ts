@@ -147,6 +147,7 @@ const legacyRedirects = [
 const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
+    qualities: [72, 75],
     unoptimized: false,
   },
   async redirects() {

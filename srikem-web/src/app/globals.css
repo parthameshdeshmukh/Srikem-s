@@ -82,6 +82,18 @@ body {
   }
 }
 
+@keyframes subtleBeacon {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  70%,
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
 .animate-marquee {
   animation: marqueeScroll 34s linear infinite;
 }
@@ -99,6 +111,11 @@ body {
   will-change: transform;
 }
 
+.animate-subtle-beacon {
+  animation: subtleBeacon 2.6s ease-out infinite;
+  will-change: transform, opacity;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -106,7 +123,8 @@ body {
   .animate-marquee,
   .animate-hero-settle,
   .animate-hero-settle-delay,
-  .animate-slow-spin {
+  .animate-slow-spin,
+  .animate-subtle-beacon {
     animation: none;
   }
 }

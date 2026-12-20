@@ -5,6 +5,7 @@ import "./globals.css";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { MotionProvider } from "@/components/MotionProvider";
+import { FloatingEnquiry } from "@/components/FloatingEnquiry";
 import { companyInfo } from "@/data/company";
 
 const inter = Inter({
@@ -200,6 +201,7 @@ gtag('config', '${gaId}');`}
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
+          <FloatingEnquiry />
         </MotionProvider>
       </body>
     </html>
