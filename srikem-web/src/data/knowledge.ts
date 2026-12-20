@@ -82,6 +82,12 @@ export const categoryDescriptions: Record<
     plainExample:
       "Srikem’s largest therapeutic group across BP, EP, USP, and INH grades.",
   },
+  Antiviral: {
+    shortDesc:
+      "Active ingredients used in the treatment of influenza and respiratory viruses.",
+    plainExample:
+      "Includes Umifenovir from Srikem’s newer antiviral portfolio.",
+  },
   Dermatology: {
     shortDesc:
       "Specialized skin-care and medicinal topical active pharmaceutical ingredients.",
@@ -172,7 +178,7 @@ export const pharmaGlossary: GlossaryItem[] = [
     plainExplanation:
       "The biologically active chemical substance inside a medicine—tablet, cream, gel, or capsule—that actually delivers the intended therapeutic effect.",
     srikemContext:
-      "Srikem manufactures and supplies 23 API products and pharmacopoeia grades as its core business since 1994.",
+      "Srikem manufactures and supplies 24 API products and pharmacopoeia grades as its core business since 1994.",
   },
   {
     term: "Excipient",

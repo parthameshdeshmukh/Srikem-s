@@ -14,6 +14,7 @@ import {
   List,
   Pill,
   Search,
+  ShieldAlert,
   ShieldCheck,
   ShieldPlus,
   Sparkles,
@@ -43,6 +44,12 @@ const categoryMeta: Record<
     softBg: "bg-srikem-blue-soft",
     text: "text-srikem-blue",
     icon: Pill,
+  },
+  Antiviral: {
+    accent: "bg-rose-600",
+    softBg: "bg-rose-50",
+    text: "text-rose-700",
+    icon: ShieldAlert,
   },
   Dermatology: {
     accent: "bg-amber-500",

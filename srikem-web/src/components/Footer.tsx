@@ -15,17 +15,7 @@ export function Footer() {
 
   return (
     <footer className="relative bg-[#05121F] text-white overflow-hidden">
-      {/* Subtle ambient glow */}
-      <div
-        className="pointer-events-none absolute -top-40 right-[-10%] h-[420px] w-[420px] rounded-full bg-srikem-blue/20 blur-[120px]"
-        aria-hidden="true"
-      />
-      <div
-        className="pointer-events-none absolute bottom-10 left-[-8%] h-[320px] w-[320px] rounded-full bg-srikem-gold/10 blur-[110px]"
-        aria-hidden="true"
-      />
-
-      {/* Top Editorial CTA Band */}
+      {/* Top Editorial CTA Band (removed expensive blur layers for crisp Lighthouse perf) */}
       <div className="relative z-10 border-b border-white/10">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 py-16 lg:py-20 flex flex-col lg:flex-row lg:items-end justify-between gap-10">
           <div className="space-y-4 max-w-2xl">

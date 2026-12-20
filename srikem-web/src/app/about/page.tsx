@@ -6,9 +6,12 @@ import { companyInfo } from "@/data/company";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
-  title: "About Us",
+  title: "About Us | API Manufacturer in Mumbai, India",
   description:
-    "Founded in 1994 by Mr. Srinivasan, Srikem Laboratories Pvt. Ltd. manufactures Active Pharmaceutical Ingredients (APIs) for India and 40+ countries worldwide.",
+    "Founded in 1994 by Mr. Srinivasan, Srikem Laboratories Pvt. Ltd. manufactures Active Pharmaceutical Ingredients (APIs) in Mumbai & MIDC Taloja for 40+ countries worldwide.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 const pillars = [

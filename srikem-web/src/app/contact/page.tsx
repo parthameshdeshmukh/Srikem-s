@@ -5,9 +5,12 @@ import { companyInfo } from "@/data/company";
 import { EnquiryForm } from "@/components/EnquiryForm";
 
 export const metadata: Metadata = {
-  title: "Contact & Enquiry",
+  title: "Contact & Enquiry | Chembur Office & MIDC Taloja Plant",
   description:
     "Contact Srikem Laboratories Pvt. Ltd. — Head Office in Chembur, Registered Office in Chunabhatti, and Manufacturing Plant in MIDC Taloja, Navi Mumbai.",
+  alternates: {
+    canonical: "/contact",
+  },
 };
 
 export default function ContactPage() {

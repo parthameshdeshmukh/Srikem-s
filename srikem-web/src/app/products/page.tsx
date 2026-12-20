@@ -5,8 +5,11 @@ import { ProductCatalog } from "@/components/ProductCatalog";
 import { allGrades, products } from "@/data/products";
 
 export const metadata: Metadata = {
-  title: "API Products",
-  description: `Explore Srikem Laboratories' portfolio of ${products.length} Active Pharmaceutical Ingredients (APIs) available in BP, EP, IP, USP, JP, and INH specifications.`,
+  title: "API Products Catalogue | BP, EP, IP, USP, JP & INH Grades",
+  description: `Explore Srikem Laboratories' portfolio of ${products.length} Active Pharmaceutical Ingredients (APIs) manufactured in Mumbai, India in BP, EP, IP, USP, JP, and INH specifications.`,
+  alternates: {
+    canonical: "/products",
+  },
 };
 
 export default function ProductsPage() {
