@@ -18,20 +18,21 @@ export function Reveal({
 }: RevealProps) {
   const initialOffset =
     direction === "left"
-      ? { x: -28, y: 0, scale: 1 }
+      ? { x: -18, y: 0, scale: 1 }
       : direction === "right"
-      ? { x: 28, y: 0, scale: 1 }
+      ? { x: 18, y: 0, scale: 1 }
       : direction === "scale"
-      ? { x: 0, y: 12, scale: 0.96 }
-      : { x: 0, y: 26, scale: 1 };
+      ? { x: 0, y: 8, scale: 0.985 }
+      : { x: 0, y: 18, scale: 1 };
 
+  // Always start at opacity: 1 so fast scrollers, crawlers, and screen readers never see blank gaps
   return (
     <motion.div
-      initial={{ opacity: 0, ...initialOffset }}
+      initial={{ opacity: 1, ...initialOffset }}
       whileInView={{ opacity: 1, x: 0, y: 0, scale: 1 }}
       viewport={{ once: true, amount: "some" }}
       transition={{
-        duration: 0.7,
+        duration: 0.55,
         delay: delay / 1000,
         ease: [0.22, 1, 0.36, 1],
       }}

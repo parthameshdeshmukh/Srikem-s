@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowUp, ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
+import { ArrowUp, ArrowUpRight, Linkedin, Mail, MapPin, Phone } from "lucide-react";
 import { companyInfo } from "@/data/company";
 
 export function Footer() {
@@ -174,6 +174,17 @@ export function Footer() {
                   {companyInfo.emails.sales}
                 </a>
               </li>
+              <li className="flex items-center gap-2.5 pt-2">
+                <Linkedin className="w-3.5 h-3.5 text-srikem-gold shrink-0" />
+                <a
+                  href={companyInfo.linkedin}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  LinkedIn
+                </a>
+              </li>
             </ul>
           </div>
         </div>
@@ -181,7 +192,7 @@ export function Footer() {
         {/* Bottom Meta Bar + Back to Top */}
         <div className="pt-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-slate-400">
           <p>
-            © {year} {companyInfo.name}. All rights reserved.
+            © {year} {companyInfo.name} All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <span className="hidden md:inline tracking-wide">

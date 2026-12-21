@@ -123,8 +123,10 @@ export function EnquiryForm() {
           </label>
           <input
             id="name"
+            name="name"
             required
             type="text"
+            autoComplete="name"
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Your name"
@@ -140,7 +142,9 @@ export function EnquiryForm() {
           </label>
           <input
             id="company"
+            name="company"
             type="text"
+            autoComplete="organization"
             value={company}
             onChange={(e) => setCompany(e.target.value)}
             placeholder="Organization"
@@ -156,8 +160,10 @@ export function EnquiryForm() {
           </label>
           <input
             id="email"
+            name="email"
             required
             type="email"
+            autoComplete="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="name@company.com"
@@ -173,7 +179,9 @@ export function EnquiryForm() {
           </label>
           <input
             id="phone"
+            name="phone"
             type="tel"
+            autoComplete="tel"
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
             placeholder="+91 ..."
@@ -191,6 +199,7 @@ export function EnquiryForm() {
         </label>
         <input
           id="product"
+          name="product"
           type="text"
           value={product}
           onChange={(e) => setProduct(e.target.value)}
@@ -208,6 +217,7 @@ export function EnquiryForm() {
         </label>
         <textarea
           id="message"
+          name="message"
           required
           rows={5}
           value={message}

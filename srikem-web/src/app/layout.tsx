@@ -49,6 +49,13 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon.png", type: "image/png", sizes: "192x192" },
+    ],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
   openGraph: {
     type: "website",
     locale: "en_IN",
@@ -106,6 +113,7 @@ const organizationSchema = {
       },
       email: companyInfo.emails.info,
       telephone: companyInfo.phones[0],
+      sameAs: [companyInfo.linkedin],
       areaServed: "Worldwide",
       contactPoint: [
         {

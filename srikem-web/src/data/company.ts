@@ -7,6 +7,7 @@ export const companyInfo = {
   founderExperienceYears: 42,
   globalCountries: 40,
   website: "https://srikem.com",
+  linkedin: "https://www.linkedin.com/company/srikem-laboratories-pvt-ltd/",
   phones: ["+91-9082414536", "+91-9324393727"],
   emails: {
     info: "info@srikem.com",

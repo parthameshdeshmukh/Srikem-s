@@ -139,6 +139,8 @@ export function ProductCatalog({ limit }: ProductCatalogProps) {
           <div className="relative flex-1 max-w-lg">
             <Search className="w-4 h-4 text-muted absolute left-4 top-1/2 -translate-y-1/2" />
             <input
+              id="product-search"
+              name="product-search"
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}

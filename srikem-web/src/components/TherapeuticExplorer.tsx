@@ -45,11 +45,13 @@ export function TherapeuticExplorer() {
 
   return (
     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-      {/* Clean Category Selector Grid (No random numbers!) */}
+      {/* Clean Category Selector Grid (last odd card spans full row for symmetry) */}
       <div className="lg:col-span-5 grid grid-cols-2 gap-3.5">
-        {categories.map((cat) => {
+        {categories.map((cat, idx) => {
           const active = cat === activeCategory;
           const Icon = categoryIcons[cat] ?? Layers;
+          const isOrphanLast =
+            categories.length % 2 === 1 && idx === categories.length - 1;
           return (
             <button
               key={cat}
@@ -57,13 +59,17 @@ export function TherapeuticExplorer() {
               onClick={() => setActiveCategory(cat)}
               onMouseEnter={() => setActiveCategory(cat)}
               className={`relative text-left p-5 rounded-2xl transition-all duration-300 cursor-pointer border ${
+                isOrphanLast ? "col-span-2 flex items-center gap-4" : ""
+              } ${
                 active
                   ? "bg-srikem-navy text-white border-srikem-navy shadow-[0_18px_40px_rgba(6,22,38,0.18)] -translate-y-0.5"
                   : "bg-white text-ink border-border-hairline hover:border-srikem-blue/40 hover:shadow-md"
               }`}
             >
               <div
-                className={`mb-4 inline-flex h-10 w-10 items-center justify-center rounded-xl transition-colors ${
+                className={`${
+                  isOrphanLast ? "shrink-0" : "mb-4"
+                } inline-flex h-10 w-10 items-center justify-center rounded-xl transition-colors ${
                   active
                     ? "bg-srikem-gold/20 text-srikem-gold"
                     : "bg-srikem-blue-soft text-srikem-blue"
@@ -71,16 +77,18 @@ export function TherapeuticExplorer() {
               >
                 <Icon className="w-5 h-5" />
               </div>
-              <p className="font-display text-sm sm:text-base font-semibold leading-snug">
-                {cat}
-              </p>
-              <p
-                className={`text-[11px] mt-1 transition-colors ${
-                  active ? "text-slate-300" : "text-muted"
-                }`}
-              >
-                Explore segment
-              </p>
+              <div>
+                <p className="font-display text-sm sm:text-base font-semibold leading-snug">
+                  {cat}
+                </p>
+                <p
+                  className={`text-[11px] mt-1 transition-colors ${
+                    active ? "text-slate-300" : "text-muted"
+                  }`}
+                >
+                  Explore segment
+                </p>
+              </div>
             </button>
           );
         })}

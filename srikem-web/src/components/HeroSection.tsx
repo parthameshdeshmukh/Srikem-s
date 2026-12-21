@@ -98,13 +98,13 @@ export function HeroSection() {
               <span className="font-editorial italic font-normal text-srikem-gold">
                 Active
               </span>
-            </span>
+            </span>{" "}
             <span className="block">
               <span className="font-editorial italic font-normal text-srikem-gold">
                 Pharmaceutical
               </span>{" "}
               Ingredients
-            </span>
+            </span>{" "}
             <span className="block text-white/95">for a Global Market.</span>
           </h1>
 

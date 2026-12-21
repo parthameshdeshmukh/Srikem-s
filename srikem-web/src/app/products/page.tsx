@@ -40,8 +40,8 @@ export default function ProductsPage() {
               </h1>
               <p className="mt-5 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
                 Search and filter our complete portfolio by therapeutic category
-                or pharmacopoeia grade. Click any row to quick-preview specs,
-                learn what each grade means, or request a quote.
+                or pharmacopoeia grade. Click any product to view full
+                specifications, learn what each grade means, or request a quote.
               </p>
             </div>
 
