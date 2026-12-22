@@ -43,7 +43,7 @@ export default function LearnPage() {
             </h1>
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl">
               Whether you are evaluating a supplier, studying pharmaceutical
-              manufacturing, or exploring our product grades—this plain-English
+              manufacturing, or exploring our product grades, this plain-English
               guide breaks down how APIs work and what global quality standards
               mean.
             </p>
@@ -76,8 +76,8 @@ export default function LearnPage() {
               </h3>
               <p className="text-sm text-muted leading-relaxed">
                 The active chemical molecule that produces the actual medical
-                benefit—for example, Clotrimazole for antifungal therapy or
-                Tretinoin for dermatology.
+                benefit (for example, Clotrimazole for antifungal therapy or
+                Tretinoin for dermatology).
               </p>
             </Reveal>
 

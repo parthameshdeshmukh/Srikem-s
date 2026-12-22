@@ -32,11 +32,11 @@ export default function ProductsPage() {
                 </p>
               </div>
               <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold leading-[1.06] tracking-tight">
-                Precision{" "}
+                Find the API you need, in the{" "}
                 <span className="font-editorial italic font-normal text-srikem-gold">
-                  pharmaceutical
+                  grade
                 </span>{" "}
-                ingredients &amp; specifications.
+                you need.
               </h1>
               <p className="mt-5 text-base sm:text-lg text-slate-300 max-w-2xl leading-relaxed">
                 Search and filter our complete portfolio by therapeutic category

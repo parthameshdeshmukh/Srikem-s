@@ -90,7 +90,7 @@ export const categoryDescriptions: Record<
   },
   Dermatology: {
     shortDesc:
-      "Specialized skin-care and medicinal topical active pharmaceutical ingredients.",
+      "Specialized skincare and medicinal topical active pharmaceutical ingredients.",
     plainExample: "Includes pharmaceutical and selected cosmetic-grade actives.",
   },
   Analgesic: {
@@ -137,7 +137,7 @@ export const moleculeJourney: ProcessStage[] = [
       "Refining multi-step organic chemistry for reproducible purity, safety, and efficient commercial scale-up.",
     details: [
       "Custom & toll manufacturing route adaptation",
-      "Alignment with statutory safety & PCB norms",
+      "Alignment with statutory safety & MPCB norms",
     ],
   },
   {
@@ -176,7 +176,7 @@ export const pharmaGlossary: GlossaryItem[] = [
     term: "API",
     fullForm: "Active Pharmaceutical Ingredient",
     plainExplanation:
-      "The biologically active chemical substance inside a medicine—tablet, cream, gel, or capsule—that actually delivers the intended therapeutic effect.",
+      "The biologically active chemical substance inside a medicine (tablet, cream, gel, or capsule) that actually delivers the intended therapeutic effect.",
     srikemContext:
       "Srikem manufactures and supplies 25 API products and pharmacopoeia grades as its core business since 1994.",
   },
@@ -216,7 +216,7 @@ export const pharmaGlossary: GlossaryItem[] = [
     term: "Custom / Toll",
     fullForm: "Custom & Toll Manufacturing",
     plainExplanation:
-      "Contract manufacturing where a company synthesizes a client’s specific molecule—either developing the process (custom) or manufacturing using client inputs/designs (toll).",
+      "Contract manufacturing where a company synthesizes a client’s specific molecule, either developing the process (custom) or manufacturing using client inputs/designs (toll).",
     srikemContext:
       "Srikem’s multi-purpose plant at MIDC Taloja supports both custom and toll manufacturing requests.",
   },
@@ -231,7 +231,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "What is an Active Pharmaceutical Ingredient (API)?",
     answer:
-      "An API is the core active ingredient in any medicine that produces the intended health effect—for example, Clotrimazole inside an antifungal cream or Tretinoin inside a dermatological formulation. Pharmaceutical brands combine APIs with excipients to produce finished tablets, creams, and gels.",
+      "An API is the core active ingredient in any medicine that produces the intended health effect, for example, Clotrimazole inside an antifungal cream or Tretinoin inside a dermatological formulation. Pharmaceutical brands combine APIs with excipients to produce finished tablets, creams, and gels.",
   },
   {
     question: "What do grades like BP, EP, IP, USP, JP, and INH mean?",
@@ -246,7 +246,7 @@ export const homeFaqs: FaqItem[] = [
   {
     question: "Which quality standards do Srikem Laboratories follow?",
     answer:
-      "Srikem operates in alignment with Current Good Manufacturing Practice (cGMP) standards and international ICH Q7 guidelines. Our plant operations also comply with local FDA, Pollution Control Board, and Health & Safety Authorities.",
+      "Srikem operates in alignment with Current Good Manufacturing Practice (cGMP) standards and international ICH Q7 guidelines. Our plant operations also comply with the State Licensing Authority (SLA), Maharashtra Pollution Control Board (MPCB), and Health & Safety Authorities.",
   },
   {
     question: "How can I request product specifications, pricing, or samples?",

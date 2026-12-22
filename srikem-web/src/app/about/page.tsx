@@ -9,7 +9,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "About Us | API Manufacturer in Mumbai, India",
   description:
-    "Founded in 1994 by Mr. Srinivasan, Srikem Laboratories Pvt. Ltd. manufactures Active Pharmaceutical Ingredients (APIs) in Mumbai & MIDC Taloja for 40+ countries worldwide.",
+    "Founded in 1994 by Mr. S. Srinivasan, Srikem Laboratories Pvt. Ltd. manufactures Active Pharmaceutical Ingredients (APIs) in Mumbai & MIDC Taloja for 40+ countries worldwide.",
   alternates: {
     canonical: "/about",
   },
@@ -19,7 +19,7 @@ const pillars = [
   {
     icon: ShieldCheck,
     title: "Consistent Quality",
-    text: "Every batch is guided by cGMP discipline and international ICH Q7 standards—never compromising consistency for speed.",
+    text: "Every batch is guided by cGMP discipline and international ICH Q7 standards, never compromising consistency for speed.",
   },
   {
     icon: Award,
@@ -74,23 +74,44 @@ export default function AboutPage() {
               Leadership &amp; Heritage
             </p>
             <h2 className="font-display text-3xl sm:text-4xl font-semibold text-srikem-navy leading-tight">
-              Built on {companyInfo.founderExperienceYears}+ years of real
-              pharmaceutical industry experience.
+              Built on our founder’s {companyInfo.founderExperienceYears}+ years
+              in the pharmaceutical industry.
             </h2>
             <p className="text-base leading-relaxed text-muted">
-              Srikem Laboratories Pvt. Ltd. was established in{" "}
+              Srikem Laboratories was founded in{" "}
               <strong className="text-ink">{companyInfo.founded}</strong> by{" "}
-              <strong className="text-ink">{companyInfo.founder}</strong>. Over
-              three decades, the company has grown into an approved vendor for
-              top pharmaceutical companies in India and across more than{" "}
-              {companyInfo.globalCountries} countries.
+              <strong className="text-ink">{companyInfo.founder}</strong>, who
+              brings more than {companyInfo.founderExperienceYears} years of
+              experience in the pharmaceutical industry. We manufacture Active
+              Pharmaceutical Ingredients (APIs) for pharmaceutical companies
+              across India and in more than {companyInfo.globalCountries}{" "}
+              countries.
             </p>
             <p className="text-base leading-relaxed text-muted">
-              Combining a multi-purpose organic synthesis plant at MIDC Taloja
-              with a DSIR-approved R&amp;D facility, Srikem maintains a clear,
-              unwavering focus: manufacturing, packaging, and supplying
-              consistent, high-quality Active Pharmaceutical Ingredients within
-              strict timelines.
+              Our range is strongest in antihistamines, alongside antifungal,
+              dermatology and other specialty APIs. Depending on the product, we
+              supply to BP, EP, IP, USP and JP specifications, or to in-house
+              specifications where a customer needs them.
+            </p>
+            <p className="text-base leading-relaxed text-muted">
+              Everything is made at our multi-purpose plant at MIDC Taloja,
+              Navi Mumbai. Our DSIR-approved R&amp;D facility develops and
+              refines our processes, and we also take on custom and toll
+              manufacturing.
+            </p>
+            <p className="text-base leading-relaxed text-muted">
+              Our quality systems follow cGMP and are aligned with ICH Q7. Every
+              batch is traceable and tested against its specification before
+              release.
+            </p>
+            <p className="text-base leading-relaxed font-semibold text-srikem-navy pt-1">
+              Looking for an API, or a partner to make one?{" "}
+              <Link
+                href="/contact#enquiry"
+                className="text-srikem-blue hover:text-srikem-navy underline underline-offset-4 transition-colors"
+              >
+                Talk to our team.
+              </Link>
             </p>
           </Reveal>
 

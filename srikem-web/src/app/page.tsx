@@ -68,7 +68,7 @@ export default function HomePage() {
                 Founded by <strong className="text-ink">{companyInfo.founder}</strong>{" "}
                 with over {companyInfo.founderExperienceYears} years of
                 pharmaceutical industry insight, Srikem Laboratories operates as
-                an approved vendor to leading formulation companies—prioritizing
+                an approved vendor to leading formulation companies, prioritizing
                 purity, reliable packaging, and committed delivery timelines.
               </p>
 
@@ -87,8 +87,9 @@ export default function HomePage() {
                     Statutory &amp; Safety Alignment
                   </p>
                   <p className="mt-1.5 text-xs text-muted leading-relaxed">
-                    Compliant with local FDA, Pollution Control Board, and
-                    Health &amp; Safety guidelines.
+                    Compliant with the State Licensing Authority (SLA),
+                    Maharashtra Pollution Control Board (MPCB), and Health
+                    &amp; Safety guidelines.
                   </p>
                 </div>
               </div>
@@ -192,8 +193,8 @@ export default function HomePage() {
               </span>
             </h2>
             <p className="text-base text-slate-300 leading-relaxed">
-              Hover or click each stage to follow how Srikem Laboratories develops,
-              manufactures, verifies, and delivers pharmaceutical ingredients.
+              Follow how Srikem Laboratories develops, manufactures, verifies,
+              and delivers pharmaceutical ingredients.
             </p>
           </Reveal>
 
@@ -208,13 +209,13 @@ export default function HomePage() {
             <div className="flex items-center gap-3">
               <span className="h-[1.5px] w-8 bg-srikem-gold rounded-full" />
               <p className="text-xs font-semibold uppercase tracking-[0.22em] text-srikem-blue">
-                Integrated Capabilities
+                What We Do
               </p>
             </div>
             <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold leading-[1.08] tracking-tight text-srikem-navy">
-              Infrastructure built for{" "}
+              Development, manufacturing and quality,{" "}
               <span className="font-editorial italic font-normal text-srikem-blue">
-                precision &amp; scale.
+                under one team.
               </span>
             </h2>
           </Reveal>
@@ -245,7 +246,7 @@ export default function HomePage() {
               </h2>
               <p className="text-base text-muted leading-relaxed">
                 Click any pharmacopoeia standard to learn where it applies in
-                plain English—and see which Srikem APIs match that grade.
+                plain English, and see which Srikem APIs match that grade.
               </p>
             </div>
             <Link
@@ -273,14 +274,16 @@ export default function HomePage() {
                 </span>
               </div>
               <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold leading-[1.08]">
-                Supplying pharmaceutical leaders across{" "}
+                Serving pharmaceutical markets across{" "}
                 <span className="text-srikem-gold font-editorial italic font-normal">
                   {companyInfo.globalCountries}+ countries.
                 </span>
               </h2>
               <p className="text-base text-slate-300 leading-relaxed">
-                From our hub in Mumbai and MIDC Taloja, hover or select any
-                region on the map to explore Srikem’s international supply reach.
+                Headquartered in Mumbai, with manufacturing at MIDC Taloja,
+                Srikem Laboratories supplies Active Pharmaceutical Ingredients
+                to partners around the world. Select a region on the map to
+                learn more.
               </p>
             </div>
             <Link

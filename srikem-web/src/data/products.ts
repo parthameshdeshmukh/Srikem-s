@@ -59,7 +59,7 @@ export const products: Product[] = [
     gradeLabel: "BP / EP / JP",
     category: "Antifungal",
     description:
-      "Imidazole anti-fungal drug used to treat topical fungal and yeast infections such as athlete’s foot, ringworm, and itching.",
+      "Imidazole antifungal drug used to treat topical fungal and yeast infections such as athlete’s foot, ringworm, and itching.",
     featured: true,
   },
   {
@@ -79,7 +79,7 @@ export const products: Product[] = [
     gradeLabel: "BP / EP / USP",
     category: "Antihistamine",
     description:
-      "Antihistamine used in the treatment of chronic urticaria, dermatitis, histamine-mediated pruritus, nausea and vomiting, and—in combination with an opiate agonist—anxiolytic pain. Also effective as an antiemetic, for relief of anxiety and tension, and as a sedative. (Oral/Tablet)",
+      "Antihistamine used in the treatment of chronic urticaria, dermatitis, histamine-mediated pruritus, nausea and vomiting, and (in combination with an opiate agonist) anxiolytic pain. Also effective as an antiemetic, for relief of anxiety and tension, and as a sedative. (Oral/Tablet)",
     featured: true,
   },
   {

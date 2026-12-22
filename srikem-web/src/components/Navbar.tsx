@@ -75,7 +75,7 @@ export function Navbar() {
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         solid
           ? "bg-white/95 backdrop-blur-xl border-b border-border-hairline shadow-[0_4px_24px_rgba(4,95,169,0.08)]"
-          : "bg-gradient-to-b from-[#023663]/68 to-transparent border-b border-white/15"
+          : "bg-gradient-to-b from-[#023663]/68 to-transparent"
       }`}
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10 h-20 flex items-center justify-between">

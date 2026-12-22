@@ -3,7 +3,7 @@ export const companyInfo = {
   shortName: "Srikem Laboratories",
   tagline: "Active Pharmaceutical Ingredients",
   founded: 1994,
-  founder: "Mr. Srinivasan",
+  founder: "Mr. S. Srinivasan",
   founderExperienceYears: 42,
   globalCountries: 40,
   website: "https://srikem.com",
@@ -34,7 +34,7 @@ export const companyInfo = {
     },
   },
   summary:
-    "Founded in 1994 by Mr. Srinivasan, Srikem Laboratories Pvt. Ltd. is a trusted global source and manufacturer of Active Pharmaceutical Ingredients (APIs) and key pharmaceutical products, serving top pharmaceutical companies in India and across more than 40 countries.",
+    "Founded in 1994 by Mr. S. Srinivasan, Srikem Laboratories Pvt. Ltd. is a trusted global source and manufacturer of Active Pharmaceutical Ingredients (APIs) and key pharmaceutical products, serving top pharmaceutical companies in India and across more than 40 countries.",
   stats: [
     { value: 1994, label: "Year Founded", prefix: "", suffix: "", isYear: true },
     { value: 42, label: "Years of Founder Experience", prefix: "", suffix: "+" },
@@ -64,7 +64,7 @@ export const companyInfo = {
       number: "04",
       title: "Quality & Regulatory Services",
       description:
-        "Operations aligned with Current Good Manufacturing Practice (cGMP) standards, international ICH Q7 guidelines, and regulatory compliance with local FDA, Pollution Control Board, and Health & Safety Authorities.",
+        "Operations aligned with Current Good Manufacturing Practice (cGMP) standards, international ICH Q7 guidelines, and regulatory compliance with the State Licensing Authority (SLA), Maharashtra Pollution Control Board (MPCB), and Health & Safety Authorities.",
     },
   ],
   complianceItems: [
@@ -86,7 +86,7 @@ export const companyInfo = {
     {
       title: "Statutory & Safety Compliance",
       detail:
-        "Plant operations comply with guidelines set by the local FDA, Pollution Control Board, and Health & Safety Authorities.",
+        "Plant operations comply with guidelines set by the State Licensing Authority (SLA), Maharashtra Pollution Control Board (MPCB), and Health & Safety Authorities.",
     },
   ],
   navigation: [

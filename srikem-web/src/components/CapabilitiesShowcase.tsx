@@ -48,7 +48,7 @@ const tabMeta = [
     tag: "cGMP & ICH Q7",
     headline: "Disciplined quality assurance governing every stage.",
     detail:
-      "Independent testing and statutory compliance across local FDA, Pollution Control Board, and Health & Safety requirements.",
+      "Independent testing and statutory compliance across State Licensing Authority (SLA), Maharashtra Pollution Control Board (MPCB), and Health & Safety requirements.",
     href: "/manufacturing#quality",
     cta: "Quality & Compliance",
   },

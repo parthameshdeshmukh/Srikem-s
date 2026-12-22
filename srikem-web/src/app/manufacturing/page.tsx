@@ -82,7 +82,7 @@ export default function ManufacturingPage() {
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-srikem-blue shrink-0 mt-0.5" />
-                <span>Compliance with local FDA &amp; Pollution Control Board</span>
+                <span>Compliance with State Licensing Authority (SLA) &amp; Maharashtra Pollution Control Board (MPCB)</span>
               </li>
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-srikem-blue shrink-0 mt-0.5" />

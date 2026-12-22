@@ -7,7 +7,7 @@ const milestones = [
     phase: "Foundation",
     title: "Established in Mumbai",
     description:
-      "Founded by Mr. Srinivasan, bringing over 42 years of pharmaceutical industry experience to build a dependable source of Active Pharmaceutical Ingredients.",
+      "Founded by Mr. S. Srinivasan, bringing over 42 years of pharmaceutical industry experience to build a dependable source of Active Pharmaceutical Ingredients.",
     icon: Building2,
   },
   {
@@ -15,7 +15,7 @@ const milestones = [
     phase: "Manufacturing",
     title: "MIDC Taloja Multi-Purpose Facility",
     description:
-      "Multi-purpose synthesis plant equipped for complex organic chemistry and custom/toll manufacturing in compliance with local FDA, PCB, and Health & Safety guidelines.",
+      "Multi-purpose synthesis plant equipped for complex organic chemistry and custom/toll manufacturing in compliance with the State Licensing Authority (SLA), Maharashtra Pollution Control Board (MPCB), and Health & Safety guidelines.",
     icon: Factory,
   },
   {

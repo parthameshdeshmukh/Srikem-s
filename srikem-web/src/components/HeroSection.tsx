@@ -90,38 +90,33 @@ export function HeroSection() {
       </div>
 
       {/* Main Hero Copy — Immediately visible at opacity: 1 for fast FCP/LCP! */}
-      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 lg:px-10 pt-36 pb-14 lg:pt-44 lg:pb-16 my-auto">
+      <div className="relative z-10 mx-auto max-w-7xl w-full px-6 lg:px-10 pt-32 pb-12 sm:pt-36 sm:pb-14 lg:pt-44 lg:pb-16 my-auto">
         <div className="max-w-3xl">
-          <div className="flex items-center gap-3 mb-7 animate-hero-settle">
+          <div className="flex items-center gap-3 mb-6 sm:mb-7 animate-hero-settle">
             <span className="h-[1.5px] w-10 bg-srikem-gold" />
             <span className="text-[11px] font-semibold uppercase tracking-[0.24em] text-srikem-gold">
               Established {companyInfo.founded} · Mumbai, India
             </span>
           </div>
 
-          <h1 className="font-display text-4xl sm:text-5xl lg:text-[4.5rem] font-semibold leading-[1.04] tracking-tight text-white animate-hero-settle">
-            <span className="block">
-              Precision{" "}
-              <span className="font-editorial italic font-normal text-srikem-gold">
-                Active
-              </span>
-            </span>{" "}
-            <span className="block">
-              <span className="font-editorial italic font-normal text-srikem-gold">
-                Pharmaceutical
-              </span>{" "}
-              Ingredients
-            </span>{" "}
-            <span className="block text-white/95">for a Global Market.</span>
+          <h1 className="font-display text-4xl sm:text-5xl lg:text-[4.5rem] font-semibold leading-[1.06] tracking-tight text-white animate-hero-settle">
+            Three Decades of{" "}
+            <span className="font-editorial italic font-normal text-srikem-gold">
+              API Manufacturing.
+            </span>
           </h1>
 
-          <p className="mt-7 text-base sm:text-lg leading-relaxed text-slate-200/95 max-w-2xl animate-hero-settle-delay">
+          <p className="mt-4 font-display text-lg sm:text-xl lg:text-2xl font-medium tracking-tight text-white/90 animate-hero-settle">
+            Rooted in Chemistry. Trusted Across Borders.
+          </p>
+
+          <p className="mt-5 text-base sm:text-lg leading-relaxed text-slate-200/95 max-w-2xl animate-hero-settle-delay">
             Trusted Indian manufacturer of cGMP &amp; ICH Q7 aligned Active
-            Pharmaceutical Ingredients—combining multi-purpose organic synthesis
+            Pharmaceutical Ingredients, combining multi-purpose organic synthesis
             at MIDC Taloja with DSIR-approved R&amp;D.
           </p>
 
-          <div className="mt-10 flex flex-wrap items-center gap-4 animate-hero-settle-delay">
+          <div className="mt-8 sm:mt-10 flex flex-wrap items-center gap-4 animate-hero-settle-delay">
             <Link
               href="/products"
               className="group inline-flex items-center gap-2.5 rounded-full bg-srikem-gold text-srikem-navy px-7 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-white shadow-[0_8px_24px_rgba(245,172,32,0.2)]"
