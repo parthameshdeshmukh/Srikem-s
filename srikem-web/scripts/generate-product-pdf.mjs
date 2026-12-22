@@ -80,6 +80,13 @@ const logoLightBytes = fs.readFileSync(
 );
 const logoLightImage = await pdfDoc.embedPng(logoLightBytes);
 
+const headerBgImage = await pdfDoc.embedPng(
+  fs.readFileSync(path.join(rootDir, "scripts/pdf-header-bg.png"))
+);
+const headerSlimImage = await pdfDoc.embedPng(
+  fs.readFileSync(path.join(rootDir, "scripts/pdf-header-slim.png"))
+);
+
 function wrapText(text, font, size, maxWidth) {
   const words = text.split(/\s+/);
   const lines = [];
@@ -152,21 +159,12 @@ function createContentPage(isFirst) {
   const page = pdfDoc.addPage([PAGE_W, PAGE_H]);
 
   if (isFirst) {
-    // Primary Option B Srikem Blue header band with deep sapphire shadow corner
-    page.drawRectangle({
+    // True pixel-smooth raster gradient (zero vector seams in any PDF viewer)
+    page.drawImage(headerBgImage, {
       x: 0,
       y: PAGE_H - 134,
       width: PAGE_W,
       height: 134,
-      color: BLUE,
-    });
-    page.drawRectangle({
-      x: 0,
-      y: PAGE_H - 134,
-      width: 245,
-      height: 134,
-      color: NAVY,
-      opacity: 0.48,
     });
     page.drawRectangle({
       x: 0,
@@ -213,21 +211,12 @@ function createContentPage(isFirst) {
     return { page, y: PAGE_H - 166 };
   }
 
-  // Continuation slim header matching Option B primary theme
-  page.drawRectangle({
+  // Continuation slim header with true pixel-smooth gradient
+  page.drawImage(headerSlimImage, {
     x: 0,
     y: PAGE_H - 54,
     width: PAGE_W,
     height: 54,
-    color: BLUE,
-  });
-  page.drawRectangle({
-    x: 0,
-    y: PAGE_H - 54,
-    width: 220,
-    height: 54,
-    color: NAVY,
-    opacity: 0.42,
   });
   page.drawRectangle({
     x: 0,
