@@ -43,14 +43,15 @@ const products = objectBlocks.map((block) => {
   };
 });
 
-// Brand colors (derived directly from Srikem logo)
-const NAVY = rgb(0.024, 0.086, 0.149); // #061626
-const BLUE = rgb(0.0157, 0.3725, 0.6627); // #045FA9
-const GOLD = rgb(0.9608, 0.6745, 0.1255); // #F5AC20
-const INK = rgb(0.086, 0.141, 0.212); // #162436
-const MUTED = rgb(0.333, 0.396, 0.471); // #556578
-const LIGHT_BG = rgb(0.957, 0.965, 0.976); // #F4F6F9
-const BORDER = rgb(0.886, 0.91, 0.941); // #E2E8F0
+// Brand colors (matched directly to finalized Option B theme tokens in globals.css)
+const NAVY = rgb(0.008, 0.2, 0.369); // #02335E (deep brand sapphire)
+const DEEP_BLUE = rgb(0.004, 0.122, 0.231); // #011F3B (cinematic shadow accent)
+const BLUE = rgb(0.0157, 0.3725, 0.6627); // #045FA9 (primary brand blue)
+const GOLD = rgb(0.9608, 0.6745, 0.1255); // #F5AC20 (primary brand orange/gold)
+const INK = rgb(0.051, 0.133, 0.22); // #0D2238
+const MUTED = rgb(0.302, 0.384, 0.471); // #4D6278
+const LIGHT_BG = rgb(0.957, 0.969, 0.984); // #F4F7FB
+const BORDER = rgb(0.867, 0.902, 0.941); // #DDE6F0
 const WHITE = rgb(1, 1, 1);
 
 const PAGE_W = 595.28; // A4 width pt
@@ -151,13 +152,21 @@ function createContentPage(isFirst) {
   const page = pdfDoc.addPage([PAGE_W, PAGE_H]);
 
   if (isFirst) {
-    // Bold navy cover header band
+    // Primary Option B Srikem Blue header band with deep sapphire shadow corner
     page.drawRectangle({
       x: 0,
       y: PAGE_H - 134,
       width: PAGE_W,
       height: 134,
+      color: BLUE,
+    });
+    page.drawRectangle({
+      x: 0,
+      y: PAGE_H - 134,
+      width: 245,
+      height: 134,
       color: NAVY,
+      opacity: 0.48,
     });
     page.drawRectangle({
       x: 0,
@@ -165,6 +174,14 @@ function createContentPage(isFirst) {
       width: PAGE_W,
       height: 4,
       color: GOLD,
+    });
+    page.drawRectangle({
+      x: 0,
+      y: PAGE_H - 140,
+      width: PAGE_W,
+      height: 2,
+      color: DEEP_BLUE,
+      opacity: 0.35,
     });
 
     const headerLogoH = 38;
@@ -190,19 +207,27 @@ function createContentPage(isFirst) {
         y: PAGE_H - 115,
         size: 8.5,
         font: fontRegular,
-        color: rgb(0.79, 0.84, 0.9),
+        color: rgb(0.91, 0.94, 0.98),
       }
     );
     return { page, y: PAGE_H - 166 };
   }
 
-  // Continuation slim header
+  // Continuation slim header matching Option B primary theme
   page.drawRectangle({
     x: 0,
     y: PAGE_H - 54,
     width: PAGE_W,
     height: 54,
+    color: BLUE,
+  });
+  page.drawRectangle({
+    x: 0,
+    y: PAGE_H - 54,
+    width: 220,
+    height: 54,
     color: NAVY,
+    opacity: 0.42,
   });
   page.drawRectangle({
     x: 0,
@@ -236,7 +261,14 @@ function drawTableHeader(page, y) {
     y: y - 22,
     width: CONTENT_W,
     height: 22,
-    color: BLUE,
+    color: NAVY,
+  });
+  page.drawRectangle({
+    x: MARGIN_X,
+    y: y - 1.5,
+    width: CONTENT_W,
+    height: 1.5,
+    color: GOLD,
   });
   page.drawText("#", { x: MARGIN_X + 8, y: y - 14.5, size: 8, font: fontBold, color: WHITE });
   page.drawText("ACTIVE INGREDIENT", {
@@ -388,6 +420,13 @@ page.drawRectangle({
   width: CONTENT_W,
   height: 70,
   color: NAVY,
+});
+page.drawRectangle({
+  x: MARGIN_X,
+  y: y - 70,
+  width: 5,
+  height: 70,
+  color: BLUE,
 });
 page.drawRectangle({
   x: MARGIN_X,
