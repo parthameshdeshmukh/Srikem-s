@@ -39,7 +39,7 @@ export const companyInfo = {
     { value: 1994, label: "Year Founded", prefix: "", suffix: "", isYear: true },
     { value: 42, label: "Years of Founder Experience", prefix: "", suffix: "+" },
     { value: 40, label: "Countries Served Globally", prefix: "", suffix: "+" },
-    { value: 24, label: "API Products & Grades", prefix: "", suffix: "" },
+    { value: 25, label: "API Products & Grades", prefix: "", suffix: "" },
   ],
   capabilities: [
     {

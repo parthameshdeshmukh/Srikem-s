@@ -178,7 +178,7 @@ export const pharmaGlossary: GlossaryItem[] = [
     plainExplanation:
       "The biologically active chemical substance inside a medicine—tablet, cream, gel, or capsule—that actually delivers the intended therapeutic effect.",
     srikemContext:
-      "Srikem manufactures and supplies 24 API products and pharmacopoeia grades as its core business since 1994.",
+      "Srikem manufactures and supplies 25 API products and pharmacopoeia grades as its core business since 1994.",
   },
   {
     term: "Excipient",

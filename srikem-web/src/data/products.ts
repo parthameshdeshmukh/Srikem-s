@@ -109,7 +109,7 @@ export const products: Product[] = [
     gradeLabel: "USP",
     category: "Antihistamine",
     description:
-      "Histamine H1 antagonist used in the treatment of nausea, vertigo, and motion sickness. Also considered safe for use in pregnancy. (Oral/Tablet form)",
+      "Histamine H1 antagonist used in the treatment of nausea, vertigo, and motion sickness. (Oral/Tablet form)",
   },
   {
     slug: "meclizine-base",
@@ -118,7 +118,7 @@ export const products: Product[] = [
     gradeLabel: "INH",
     category: "Antihistamine",
     description:
-      "Histamine H1 antagonist used in the treatment of nausea, vertigo, and motion sickness. Also considered safe for use in pregnancy. (Injectable)",
+      "Histamine H1 antagonist used in the treatment of nausea, vertigo, and motion sickness. (Injectable)",
   },
   {
     slug: "meclozine-hcl",
@@ -127,7 +127,7 @@ export const products: Product[] = [
     gradeLabel: "EP / BP",
     category: "Antihistamine",
     description:
-      "Histamine H1 antagonist (Meclizine) used in the treatment of nausea, vertigo, and motion sickness. Also considered safe for use in pregnancy. (Oral/Tablet form)",
+      "Histamine H1 antagonist (Meclizine) used in the treatment of nausea, vertigo, and motion sickness. (Oral/Tablet form)",
   },
   {
     slug: "permethrin",
@@ -229,13 +229,22 @@ export const products: Product[] = [
       "Hematinic compound (Iron Polysucrose) indicated for the treatment of iron deficiency anemia in patients with chronic kidney disease (CKD).",
   },
   {
-    slug: "chlorphenoxamine-chlophedianol-hcl",
-    name: "Chlorphenoxamine / Chlophedianol HCL",
+    slug: "chlophedianol-hcl",
+    name: "Chlophedianol HCL",
     grades: ["INH"],
     gradeLabel: "INH",
     category: "Specialty API",
     description:
-      "Chlophedianol HCL used in the treatment of dry cough, manufactured to in-house (INH) specifications.",
+      "Used in the treatment of dry cough, manufactured to in-house (INH) specifications.",
+  },
+  {
+    slug: "chlorphenoxamine-hcl",
+    name: "Chlorphenoxamine HCL",
+    grades: ["INH"],
+    gradeLabel: "INH",
+    category: "Antihistamine",
+    description:
+      "Active Pharmaceutical Ingredient manufactured to in-house (INH) specifications under cGMP and ICH Q7 guidelines.",
   },
   {
     slug: "monobenzone",

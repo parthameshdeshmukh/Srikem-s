@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     template: "%s | Srikem Laboratories",
   },
   description:
-    "Srikem Laboratories Pvt. Ltd. is a cGMP & ICH Q7 aligned API manufacturer in Mumbai, India (MIDC Taloja plant) with DSIR-approved R&D, supplying 24 APIs to 40+ countries since 1994.",
+    "Srikem Laboratories Pvt. Ltd. is a cGMP & ICH Q7 aligned API manufacturer in Mumbai, India (MIDC Taloja plant) with DSIR-approved R&D, supplying 25 APIs to 40+ countries since 1994.",
   keywords: [
     "Srikem Laboratories",
     "API manufacturer in Mumbai",

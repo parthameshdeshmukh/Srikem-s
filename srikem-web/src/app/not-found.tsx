@@ -56,7 +56,7 @@ export default function NotFound() {
               Product Catalogue
             </p>
             <p className="text-xs text-slate-400 mt-1">
-              24 APIs across BP, EP, IP, USP, JP &amp; INH
+              25 APIs across BP, EP, IP, USP, JP &amp; INH
             </p>
           </Link>
           <Link

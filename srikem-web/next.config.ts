@@ -119,7 +119,12 @@ const legacyRedirects = [
   },
   {
     source: "/chlophedianol-hcl-new-inh",
-    destination: "/products/chlorphenoxamine-chlophedianol-hcl",
+    destination: "/products/chlophedianol-hcl",
+    permanent: true,
+  },
+  {
+    source: "/products/chlorphenoxamine-chlophedianol-hcl",
+    destination: "/products/chlophedianol-hcl",
     permanent: true,
   },
   {
