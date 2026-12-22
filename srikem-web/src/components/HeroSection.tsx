@@ -35,14 +35,14 @@ export function HeroSection() {
           fetchPriority="high"
           quality={72}
           sizes="100vw"
-          className="object-cover object-center contrast-[1.06] saturate-[1.08] brightness-[0.88]"
+          className="object-cover object-center contrast-[1.06] saturate-[1.08] brightness-[0.96]"
         />
-        {/* Split-tone cinematic vignette: deep sapphire shadows + cobalt midtone + subtle amber rim */}
+        {/* Split-tone cinematic vignette: keeps left reactor visible while protecting text contrast */}
         <div
           className="absolute inset-0"
           style={{
             background:
-              "radial-gradient(ellipse 65% 70% at 86% 24%, rgba(245,172,32,0.14) 0%, transparent 55%), linear-gradient(105deg, rgba(1,29,56,0.95) 0%, rgba(2,51,94,0.82) 48%, rgba(4,95,169,0.38) 100%)",
+              "radial-gradient(ellipse 52% 64% at 32% 50%, rgba(1,29,56,0.52) 0%, transparent 72%), radial-gradient(ellipse 65% 70% at 86% 24%, rgba(245,172,32,0.14) 0%, transparent 55%), linear-gradient(105deg, rgba(1,29,56,0.58) 0%, rgba(2,51,94,0.68) 42%, rgba(4,95,169,0.28) 100%)",
           }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-[#011d38] via-transparent to-[#011d38]/55" />
