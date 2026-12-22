@@ -20,7 +20,7 @@ export function HeroSection() {
   return (
     <section
       ref={heroRef}
-      className="relative min-h-[92vh] flex flex-col justify-between bg-srikem-blue text-white overflow-hidden"
+      className="relative min-h-[92vh] flex flex-col justify-between bg-[#011f3b] text-white overflow-hidden"
     >
       {/* Optimized Parallax Background Image (instant LCP paint!) */}
       <motion.div
@@ -35,10 +35,17 @@ export function HeroSection() {
           fetchPriority="high"
           quality={72}
           sizes="100vw"
-          className="object-cover object-center"
+          className="object-cover object-center contrast-[1.06] saturate-[1.08] brightness-[0.88]"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#023663]/92 via-[#045fa9]/80 to-[#045fa9]/40" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#023663]/90 via-transparent to-[#033f73]/50" />
+        {/* Split-tone cinematic vignette: deep sapphire shadows + cobalt midtone + subtle amber rim */}
+        <div
+          className="absolute inset-0"
+          style={{
+            background:
+              "radial-gradient(ellipse 65% 70% at 86% 24%, rgba(245,172,32,0.14) 0%, transparent 55%), linear-gradient(105deg, rgba(1,29,56,0.95) 0%, rgba(2,51,94,0.82) 48%, rgba(4,95,169,0.38) 100%)",
+          }}
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#011d38] via-transparent to-[#011d38]/55" />
       </motion.div>
 
       {/* Pure CSS GPU-composited orbital accent (zero JS main-thread cost) */}
@@ -134,7 +141,7 @@ export function HeroSection() {
       </div>
 
       {/* Crisp Stats Dock */}
-      <div className="relative z-10 border-t border-white/20 bg-[#023663]/88">
+      <div className="relative z-10 border-t border-white/15 bg-[#011b33]/88">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 grid grid-cols-2 lg:grid-cols-4 divide-x divide-white/10">
           {companyInfo.stats.map((stat) => (
             <div key={stat.label} className="py-6 px-4 sm:px-6 first:pl-0 group">

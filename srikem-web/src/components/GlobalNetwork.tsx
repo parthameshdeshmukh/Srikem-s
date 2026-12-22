@@ -141,8 +141,14 @@ export function GlobalNetwork() {
         })}
       </div>
 
-      {/* Crisp World Map Container */}
-      <div className="relative rounded-3xl overflow-hidden bg-[#023663] border border-white/15 shadow-[0_28px_70px_rgba(2,54,99,0.4)]">
+      {/* Crisp World Map Container with Radial Oceanic Depth from India */}
+      <div
+        className="relative rounded-3xl overflow-hidden border border-white/15 shadow-[0_32px_80px_rgba(1,20,38,0.5)]"
+        style={{
+          background:
+            "radial-gradient(ellipse 68% 78% at 66% 48%, #065296 0%, #022d55 56%, #011b34 100%)",
+        }}
+      >
         <div className="relative w-full aspect-[2/1] min-h-[280px]">
           <svg
             viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
@@ -284,7 +290,7 @@ export function GlobalNetwork() {
         </div>
 
         {/* Clean Active Location Info Bar */}
-        <div className="border-t border-white/15 bg-[#01294d]/95 px-6 py-5 sm:px-8">
+        <div className="border-t border-white/12 bg-[#011930]/92 px-6 py-5 sm:px-8">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeNode.id}

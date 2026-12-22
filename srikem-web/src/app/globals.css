@@ -2,17 +2,18 @@
 
 @theme inline {
   --color-srikem-blue: #045fa9;
-  --color-srikem-blue-dark: #034173;
-  --color-srikem-blue-soft: #e5eff9;
+  --color-srikem-blue-dark: #024075;
+  --color-srikem-blue-soft: #e7f0fa;
   --color-srikem-gold: #f5ac20;
-  --color-srikem-gold-deep: #d9910d;
-  --color-srikem-navy: #033f73;
-  --color-srikem-navy-light: #045fa9;
-  --color-canvas: #f2f6fb;
+  --color-srikem-gold-soft: #fef6e6;
+  --color-srikem-gold-deep: #c98208;
+  --color-srikem-navy: #02335e;
+  --color-srikem-navy-light: #054d8a;
+  --color-canvas: #f4f7fb;
   --color-surface: #ffffff;
-  --color-ink: #102a43;
-  --color-muted: #4b6178;
-  --color-border-hairline: rgba(4, 95, 169, 0.12);
+  --color-ink: #0d2238;
+  --color-muted: #4d6278;
+  --color-border-hairline: rgba(3, 51, 94, 0.1);
 
   --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
   --font-display: var(--font-plus-jakarta), var(--font-inter), system-ui, sans-serif;
@@ -24,26 +25,32 @@ html {
 }
 
 body {
-  background-color: #f2f6fb;
-  color: #102a43;
+  background-color: #f4f7fb;
+  color: #0d2238;
   font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background-color: rgba(245, 172, 32, 0.32);
-  color: #033f73;
+  background-color: rgba(245, 172, 32, 0.34);
+  color: #022a4e;
 }
 
-/* Primary Srikem Blue header & section gradient */
+/* Cinema-graded layered Srikem Blue surface (cobalt key light + whisper warm rim) */
 .bg-srikem-primary {
-  background: linear-gradient(135deg, #045fa9 0%, #034b87 58%, #023663 100%);
+  background:
+    radial-gradient(ellipse 75% 85% at 88% 14%, rgba(4, 95, 169, 0.72) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 60% at 10% 90%, rgba(245, 172, 32, 0.11) 0%, transparent 55%),
+    linear-gradient(140deg, #03447c 0%, #022f58 52%, #011f3b 100%);
 }
 
-/* Slightly deeper brand blue for bottom/footer visual grounding */
+/* Deep architectural sapphire grounding for Footer */
 .bg-srikem-deep {
-  background: linear-gradient(160deg, #033f73 0%, #022c52 60%, #01213d 100%);
+  background:
+    radial-gradient(ellipse 65% 55% at 78% 0%, rgba(4, 95, 169, 0.38) 0%, transparent 62%),
+    radial-gradient(ellipse 40% 45% at 8% 82%, rgba(245, 172, 32, 0.08) 0%, transparent 60%),
+    linear-gradient(170deg, #022a4e 0%, #011d38 58%, #011426 100%);
 }
 
 /* Subtle dot surface utility for visual richness without clutter */
