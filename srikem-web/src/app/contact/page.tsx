@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function ContactPage() {
   return (
     <div className="pt-20">
-      <section className="relative bg-srikem-navy text-white py-20 lg:py-24 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-20 lg:py-24 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-45" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-5">
           <div className="flex items-center gap-3">

@@ -175,7 +175,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. HOW AN API IS MADE — 4-Stage Learning Process Band */}
-      <section className="relative bg-srikem-navy text-white py-24 lg:py-32 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-24 lg:py-32 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-40" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-12">
           <Reveal className="max-w-2xl space-y-4">
@@ -262,7 +262,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. INTERACTIVE GLOBAL PRESENCE WORLD MAP */}
-      <section className="relative bg-srikem-navy text-white py-24 lg:py-32 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-24 lg:py-32 overflow-hidden">
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-10">
           <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="space-y-4 max-w-2xl">

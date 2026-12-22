@@ -142,7 +142,7 @@ export function CapabilitiesShowcase() {
               sizes="(max-width: 1024px) 100vw, 58vw"
               className="object-cover transition-transform duration-700 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#05121F]/95 via-[#061626]/70 to-[#061626]/30" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#023663]/95 via-[#045fa9]/68 to-[#033f73]/28" />
 
             <div className="relative z-10 h-full flex flex-col justify-between p-8 lg:p-11 text-white">
               <div className="flex items-center justify-between">

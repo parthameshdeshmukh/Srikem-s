@@ -41,7 +41,7 @@ export default function AboutPage() {
   return (
     <div className="pt-20">
       {/* Header */}
-      <section className="relative bg-srikem-navy text-white py-20 lg:py-28 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-20 lg:py-28 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-45" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
           <div className="max-w-3xl space-y-5">

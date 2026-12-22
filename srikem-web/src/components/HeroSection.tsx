@@ -20,7 +20,7 @@ export function HeroSection() {
   return (
     <section
       ref={heroRef}
-      className="relative min-h-[92vh] flex flex-col justify-between bg-[#05121F] text-white overflow-hidden"
+      className="relative min-h-[92vh] flex flex-col justify-between bg-srikem-blue text-white overflow-hidden"
     >
       {/* Optimized Parallax Background Image (instant LCP paint!) */}
       <motion.div
@@ -37,8 +37,8 @@ export function HeroSection() {
           sizes="100vw"
           className="object-cover object-center"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#05121F]/94 via-[#071A2C]/76 to-[#071A2C]/38" />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#05121F] via-transparent to-[#05121F]/45" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#023663]/92 via-[#045fa9]/80 to-[#045fa9]/40" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#023663]/90 via-transparent to-[#033f73]/50" />
       </motion.div>
 
       {/* Pure CSS GPU-composited orbital accent (zero JS main-thread cost) */}
@@ -53,7 +53,7 @@ export function HeroSection() {
             rx="170"
             ry="72"
             fill="none"
-            stroke="#F6AD21"
+            stroke="#F5AC20"
             strokeWidth="0.9"
             strokeDasharray="6 8"
           />
@@ -64,7 +64,7 @@ export function HeroSection() {
             ry="72"
             transform="rotate(60 200 200)"
             fill="none"
-            stroke="#0460A9"
+            stroke="#045FA9"
             strokeWidth="1"
           />
           <ellipse
@@ -77,7 +77,7 @@ export function HeroSection() {
             stroke="rgba(255,255,255,0.28)"
             strokeWidth="0.8"
           />
-          <circle cx="370" cy="200" r="4" fill="#F6AD21" />
+          <circle cx="370" cy="200" r="4" fill="#F5AC20" />
           <circle cx="115" cy="53" r="3.5" fill="#60A5FA" />
         </svg>
       </div>
@@ -117,7 +117,7 @@ export function HeroSection() {
           <div className="mt-10 flex flex-wrap items-center gap-4 animate-hero-settle-delay">
             <Link
               href="/products"
-              className="group inline-flex items-center gap-2.5 rounded-full bg-srikem-gold text-srikem-navy px-7 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-white shadow-[0_8px_24px_rgba(246,173,33,0.2)]"
+              className="group inline-flex items-center gap-2.5 rounded-full bg-srikem-gold text-srikem-navy px-7 py-3.5 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-white shadow-[0_8px_24px_rgba(245,172,32,0.2)]"
             >
               <span>Explore Products</span>
               <ArrowRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-1" />
@@ -133,8 +133,8 @@ export function HeroSection() {
         </div>
       </div>
 
-      {/* Crisp Stats Dock (avoid expensive backdrop-blur on mobile LCP) */}
-      <div className="relative z-10 border-t border-white/15 bg-[#05121F]/88">
+      {/* Crisp Stats Dock */}
+      <div className="relative z-10 border-t border-white/20 bg-[#023663]/88">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 grid grid-cols-2 lg:grid-cols-4 divide-x divide-white/10">
           {companyInfo.stats.map((stat) => (
             <div key={stat.label} className="py-6 px-4 sm:px-6 first:pl-0 group">

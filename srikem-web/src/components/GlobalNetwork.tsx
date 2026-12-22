@@ -141,8 +141,8 @@ export function GlobalNetwork() {
         })}
       </div>
 
-      {/* Crisp World Map Container (No blobby background balls) */}
-      <div className="relative rounded-3xl overflow-hidden bg-[#081C30] border border-white/10 shadow-[0_28px_70px_rgba(0,0,0,0.35)]">
+      {/* Crisp World Map Container */}
+      <div className="relative rounded-3xl overflow-hidden bg-[#023663] border border-white/15 shadow-[0_28px_70px_rgba(2,54,99,0.4)]">
         <div className="relative w-full aspect-[2/1] min-h-[280px]">
           <svg
             viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
@@ -162,16 +162,16 @@ export function GlobalNetwork() {
                     key={country.id ?? idx}
                     d={d}
                     fill={
-                      isIndia ? "#0460A9" : "rgba(148, 163, 184, 0.16)"
+                      isIndia ? "#F5AC20" : "rgba(255, 255, 255, 0.18)"
                     }
                     stroke={
-                      isIndia ? "#F6AD21" : "rgba(148, 163, 184, 0.25)"
+                      isIndia ? "#FFFFFF" : "rgba(255, 255, 255, 0.25)"
                     }
                     strokeWidth={isIndia ? 1.2 : 0.45}
                     className={
                       isIndia
-                        ? "transition-colors duration-300 cursor-pointer hover:fill-[#0777cf]"
-                        : "transition-colors duration-300 hover:fill-[rgba(148,163,184,0.28)]"
+                        ? "transition-colors duration-300 cursor-pointer hover:fill-[#ffbe3b]"
+                        : "transition-colors duration-300 hover:fill-[rgba(255,255,255,0.28)]"
                     }
                     onClick={isIndia ? () => setSelectedId("india") : undefined}
                   />
@@ -195,8 +195,8 @@ export function GlobalNetwork() {
                     fill="none"
                     stroke={
                       isHighlighted
-                        ? "rgba(246, 173, 33, 0.85)"
-                        : "rgba(246, 173, 33, 0.16)"
+                        ? "rgba(245, 172, 32, 0.85)"
+                        : "rgba(245, 172, 32, 0.16)"
                     }
                     strokeWidth={selectedId === region.id ? 1.9 : 1}
                     strokeDasharray={selectedId === region.id ? "none" : "4 4"}
@@ -234,7 +234,7 @@ export function GlobalNetwork() {
                         cy={pt[1]}
                         r="8"
                         fill="none"
-                        stroke="#F6AD21"
+                        stroke="#F5AC20"
                         strokeWidth="1.2"
                         opacity="0.85"
                       />
@@ -243,7 +243,7 @@ export function GlobalNetwork() {
                       cx={pt[0]}
                       cy={pt[1]}
                       r={isActive ? 4.2 : 3.4}
-                      fill={isActive ? "#F6AD21" : "#E2E8F0"}
+                      fill={isActive ? "#F5AC20" : "#E2E8F0"}
                       stroke="#081C30"
                       strokeWidth="1.2"
                       initial={{ scale: 0, opacity: 0 }}
@@ -266,7 +266,7 @@ export function GlobalNetwork() {
                   cy={hubPoint[1]}
                   r="9"
                   fill="none"
-                  stroke="#F6AD21"
+                  stroke="#F5AC20"
                   strokeWidth="1.1"
                   opacity="0.7"
                 />
@@ -274,7 +274,7 @@ export function GlobalNetwork() {
                   cx={hubPoint[0]}
                   cy={hubPoint[1]}
                   r="4.8"
-                  fill="#F6AD21"
+                  fill="#F5AC20"
                   stroke="#081C30"
                   strokeWidth="1.4"
                 />
@@ -284,7 +284,7 @@ export function GlobalNetwork() {
         </div>
 
         {/* Clean Active Location Info Bar */}
-        <div className="border-t border-white/10 bg-[#05121F]/90 px-6 py-5 sm:px-8">
+        <div className="border-t border-white/15 bg-[#01294d]/95 px-6 py-5 sm:px-8">
           <AnimatePresence mode="wait">
             <motion.div
               key={activeNode.id}
