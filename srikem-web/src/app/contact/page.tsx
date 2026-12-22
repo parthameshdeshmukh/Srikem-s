@@ -3,6 +3,7 @@ import { Suspense } from "react";
 import { ExternalLink, Mail, MapPin, Phone } from "lucide-react";
 import { companyInfo } from "@/data/company";
 import { EnquiryForm } from "@/components/EnquiryForm";
+import { LocationMap } from "@/components/LocationMap";
 
 export const metadata: Metadata = {
   title: "Contact Us | Mumbai Office & MIDC Taloja Plant",
@@ -122,6 +123,11 @@ export default function ContactPage() {
               <EnquiryForm />
             </Suspense>
           </div>
+        </div>
+
+        {/* Interactive Tab-Switched Location Map (Lazy-loaded facade for speed) */}
+        <div className="mx-auto max-w-7xl px-6 lg:px-10 mt-14">
+          <LocationMap />
         </div>
       </section>
     </div>
