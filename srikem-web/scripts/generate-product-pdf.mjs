@@ -45,8 +45,8 @@ const products = objectBlocks.map((block) => {
 
 // Brand colors (derived directly from Srikem logo)
 const NAVY = rgb(0.024, 0.086, 0.149); // #061626
-const BLUE = rgb(0.016, 0.376, 0.663); // #0460A9
-const GOLD = rgb(0.965, 0.678, 0.129); // #F6AD21
+const BLUE = rgb(0.0157, 0.3725, 0.6627); // #045FA9
+const GOLD = rgb(0.9608, 0.6745, 0.1255); // #F5AC20
 const INK = rgb(0.086, 0.141, 0.212); // #162436
 const MUTED = rgb(0.333, 0.396, 0.471); // #556578
 const LIGHT_BG = rgb(0.957, 0.965, 0.976); // #F4F6F9

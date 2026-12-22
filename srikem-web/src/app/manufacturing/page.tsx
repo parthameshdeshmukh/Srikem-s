@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 export default function ManufacturingPage() {
   return (
     <div className="pt-20">
-      <section className="relative bg-srikem-navy text-white py-20 lg:py-28 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-20 lg:py-28 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-45" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-5">
           <div className="flex items-center gap-3">
@@ -94,7 +94,7 @@ export default function ManufacturingPage() {
       </section>
 
       {/* Process Journey */}
-      <section className="relative bg-srikem-navy text-white py-20 lg:py-28 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-20 lg:py-28 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-40" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-12">
           <Reveal className="max-w-2xl space-y-3">

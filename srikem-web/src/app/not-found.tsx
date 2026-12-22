@@ -3,7 +3,7 @@ import { ArrowLeft, ArrowRight, BookOpen, FlaskConical, Mail } from "lucide-reac
 
 export default function NotFound() {
   return (
-    <section className="min-h-[78vh] pt-28 pb-20 bg-srikem-navy text-white relative overflow-hidden flex items-center">
+    <section className="min-h-[78vh] pt-28 pb-20 bg-srikem-primary text-white relative overflow-hidden flex items-center">
       <div
         className="pointer-events-none absolute inset-0 bg-navy-dots opacity-45"
         aria-hidden="true"

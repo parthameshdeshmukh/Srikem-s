@@ -14,7 +14,7 @@ export function MarqueeStrip() {
 
   return (
     <div
-      className="relative bg-srikem-blue text-white overflow-hidden border-y border-white/10 py-3.5"
+      className="relative bg-gradient-to-r from-[#011d38] via-[#02335e] to-[#011d38] text-white overflow-hidden border-y border-srikem-gold/25 py-3.5"
       aria-label="Key Srikem Laboratories highlights"
     >
       <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">

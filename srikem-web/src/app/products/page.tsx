@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function ProductsPage() {
   return (
     <div className="pt-20">
-      <section className="relative bg-srikem-navy text-white py-20 lg:py-28 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-20 lg:py-28 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-45" aria-hidden="true" />
         <div
           className="pointer-events-none absolute -top-20 right-[-5%] h-[360px] w-[360px] rounded-full bg-srikem-blue/25 blur-[110px]"
@@ -59,7 +59,7 @@ export default function ProductsPage() {
               <a
                 href="/downloads/srikem-api-product-list.pdf"
                 download="Srikem-Laboratories-API-Product-List.pdf"
-                className="group inline-flex items-center gap-2 rounded-full bg-srikem-gold text-srikem-navy px-5 py-2.5 text-xs font-semibold tracking-wide hover:bg-white transition-colors shadow-[0_8px_24px_rgba(246,173,33,0.2)]"
+                className="group inline-flex items-center gap-2 rounded-full bg-srikem-gold text-srikem-navy px-5 py-2.5 text-xs font-semibold tracking-wide hover:bg-white transition-colors shadow-[0_8px_24px_rgba(245,172,32,0.2)]"
               >
                 <Download className="w-3.5 h-3.5 transition-transform group-hover:translate-y-0.5" />
                 <span>Download Product List (PDF)</span>

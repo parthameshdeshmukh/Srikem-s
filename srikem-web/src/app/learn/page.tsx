@@ -21,7 +21,7 @@ export default function LearnPage() {
   return (
     <div className="pt-20">
       {/* Header */}
-      <section className="relative bg-srikem-navy text-white py-20 lg:py-28 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-20 lg:py-28 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-50" aria-hidden="true" />
         <div
           className="pointer-events-none absolute -top-24 right-[-8%] h-[420px] w-[420px] rounded-full bg-srikem-blue/25 blur-[120px]"
@@ -142,7 +142,7 @@ export default function LearnPage() {
       </section>
 
       {/* Molecule-to-Supply Process */}
-      <section className="relative bg-srikem-navy text-white py-20 lg:py-28 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-20 lg:py-28 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-40" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-12">
           <Reveal className="max-w-2xl space-y-3">

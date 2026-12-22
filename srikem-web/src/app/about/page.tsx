@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ExternalLink, MapPin, ShieldCheck, Globe2, Award, FlaskConical } from "lucide-react";
 import { companyInfo } from "@/data/company";
+import { HeritageTimeline } from "@/components/HeritageTimeline";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
@@ -41,7 +42,7 @@ export default function AboutPage() {
   return (
     <div className="pt-20">
       {/* Header */}
-      <section className="relative bg-srikem-navy text-white py-20 lg:py-28 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-20 lg:py-28 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-45" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
           <div className="max-w-3xl space-y-5">
@@ -107,8 +108,23 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Visual Heritage Timeline */}
+      <section className="bg-canvas py-20 lg:py-24 border-b border-border-hairline">
+        <div className="mx-auto max-w-7xl px-6 lg:px-10 space-y-12">
+          <Reveal className="max-w-2xl space-y-3">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-srikem-blue">
+              Our Journey
+            </p>
+            <h2 className="font-display text-3xl sm:text-4xl font-semibold text-srikem-navy">
+              Built steadily on capability, compliance &amp; trust.
+            </h2>
+          </Reveal>
+          <HeritageTimeline />
+        </div>
+      </section>
+
       {/* Operating Principles */}
-      <section className="bg-canvas py-20 lg:py-24">
+      <section className="bg-surface py-20 lg:py-24 border-b border-border-hairline">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 space-y-12">
           <Reveal className="max-w-2xl space-y-3">
             <p className="text-xs font-semibold uppercase tracking-[0.2em] text-srikem-blue">
@@ -123,7 +139,7 @@ export default function AboutPage() {
               const Icon = pillar.icon;
               return (
                 <Reveal key={pillar.title} delay={idx * 60}>
-                  <div className="h-full rounded-2xl bg-white border border-border-hairline p-7 space-y-4">
+                  <div className="h-full rounded-2xl bg-canvas border border-border-hairline p-7 space-y-4">
                     <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-srikem-blue-soft text-srikem-blue">
                       <Icon className="w-5 h-5" />
                     </div>
@@ -142,7 +158,7 @@ export default function AboutPage() {
       </section>
 
       {/* Locations */}
-      <section className="bg-surface py-20 lg:py-24 border-t border-border-hairline">
+      <section className="bg-canvas py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 space-y-10">
           <h2 className="font-display text-3xl font-semibold text-srikem-navy">
             Our Footprint in Mumbai &amp; Navi Mumbai
@@ -155,7 +171,7 @@ export default function AboutPage() {
               return (
                 <div
                   key={addr.label}
-                  className="rounded-2xl bg-canvas border border-border-hairline p-8 flex flex-col justify-between space-y-5"
+                  className="rounded-2xl bg-white border border-border-hairline p-8 flex flex-col justify-between space-y-5 shadow-[0_8px_28px_rgba(3,51,94,0.04)]"
                 >
                   <div className="space-y-3">
                     <MapPin className="w-5 h-5 text-srikem-blue" />

@@ -74,8 +74,8 @@ export function Navbar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         solid
-          ? "bg-white/92 backdrop-blur-xl border-b border-border-hairline shadow-[0_4px_24px_rgba(7,26,44,0.06)]"
-          : "bg-gradient-to-b from-[#061626]/70 to-transparent border-b border-white/10"
+          ? "bg-white/95 backdrop-blur-xl border-b border-border-hairline shadow-[0_4px_24px_rgba(4,95,169,0.08)]"
+          : "bg-gradient-to-b from-[#023663]/68 to-transparent border-b border-white/15"
       }`}
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-10 h-20 flex items-center justify-between">
@@ -144,7 +144,7 @@ export function Navbar() {
             href="/contact#enquiry"
             className={`group inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold tracking-wide transition-all duration-300 ${
               solid
-                ? "bg-srikem-navy text-white hover:bg-srikem-blue"
+                ? "bg-srikem-blue text-white hover:bg-srikem-gold hover:text-srikem-navy"
                 : "bg-srikem-gold text-srikem-navy hover:bg-white"
             }`}
           >

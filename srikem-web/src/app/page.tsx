@@ -48,7 +48,7 @@ export default function HomePage() {
       <MarqueeStrip />
 
       {/* 3. LEADERSHIP & PURPOSE — Non-repeating editorial story */}
-      <section className="relative bg-surface overflow-hidden">
+      <section className="relative bg-surface border-b border-border-hairline overflow-hidden">
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 py-24 lg:py-32">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-14 lg:gap-20 items-center">
             <Reveal direction="left" className="lg:col-span-6 space-y-6">
@@ -139,7 +139,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. EXPLORE BY THERAPEUTIC CATEGORY — Easy & Informative */}
-      <section className="relative bg-canvas py-24 lg:py-32">
+      <section className="relative bg-canvas py-24 lg:py-32 border-b border-border-hairline">
         <div className="pointer-events-none absolute inset-0 bg-lab-dots opacity-50" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-12">
           <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
@@ -175,7 +175,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. HOW AN API IS MADE — 4-Stage Learning Process Band */}
-      <section className="relative bg-srikem-navy text-white py-24 lg:py-32 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-24 lg:py-32 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-40" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-12">
           <Reveal className="max-w-2xl space-y-4">
@@ -202,7 +202,7 @@ export default function HomePage() {
       </section>
 
       {/* 6. INTERACTIVE CAPABILITIES SHOWCASE (4 Unique Photos!) */}
-      <section className="bg-surface py-24 lg:py-32">
+      <section className="bg-surface py-24 lg:py-32 border-b border-border-hairline">
         <div className="mx-auto max-w-7xl px-6 lg:px-10">
           <Reveal className="max-w-2xl mb-14 space-y-4">
             <div className="flex items-center gap-3">
@@ -226,7 +226,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. PHARMACOPOEIA LEARNING MATRIX (Interactive!) */}
-      <section className="bg-canvas py-24 lg:py-32">
+      <section className="bg-canvas py-24 lg:py-32 border-b border-border-hairline">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 space-y-12">
           <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="max-w-2xl space-y-4">
@@ -262,7 +262,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. INTERACTIVE GLOBAL PRESENCE WORLD MAP */}
-      <section className="relative bg-srikem-navy text-white py-24 lg:py-32 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-24 lg:py-32 overflow-hidden">
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10 space-y-10">
           <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div className="space-y-4 max-w-2xl">
@@ -299,7 +299,7 @@ export default function HomePage() {
       </section>
 
       {/* 10. QUICK ANSWERS FAQ */}
-      <section className="bg-canvas py-24 lg:py-28">
+      <section className="bg-canvas py-24 lg:py-28 border-t border-border-hairline">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
           <Reveal className="lg:col-span-4 space-y-5 lg:sticky lg:top-28">
             <div className="flex items-center gap-2.5 text-srikem-blue">

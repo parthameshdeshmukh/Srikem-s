@@ -105,7 +105,7 @@ export default async function ProductDetailPage({
         dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
       />
 
-      <section className="relative bg-srikem-navy text-white py-16 lg:py-24 overflow-hidden">
+      <section className="relative bg-srikem-primary text-white py-16 lg:py-24 overflow-hidden">
         <div className="pointer-events-none absolute inset-0 bg-navy-dots opacity-40" aria-hidden="true" />
         <div className="relative z-10 mx-auto max-w-7xl px-6 lg:px-10">
           <Link

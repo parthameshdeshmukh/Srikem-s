@@ -140,9 +140,15 @@ export function CapabilitiesShowcase() {
               fill
               quality={72}
               sizes="(max-width: 1024px) 100vw, 58vw"
-              className="object-cover transition-transform duration-700 group-hover:scale-105"
+              className="object-cover contrast-[1.06] saturate-[1.05] brightness-[0.92] transition-transform duration-700 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#05121F]/95 via-[#061626]/70 to-[#061626]/30" />
+            <div
+              className="absolute inset-0"
+              style={{
+                background:
+                  "radial-gradient(ellipse 70% 60% at 88% 12%, rgba(245,172,32,0.14) 0%, transparent 55%), linear-gradient(to top, rgba(1,29,56,0.96) 0%, rgba(3,63,115,0.68) 52%, rgba(2,47,88,0.22) 100%)",
+              }}
+            />
 
             <div className="relative z-10 h-full flex flex-col justify-between p-8 lg:p-11 text-white">
               <div className="flex items-center justify-between">

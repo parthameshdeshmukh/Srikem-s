@@ -14,7 +14,7 @@ export function Footer() {
   };
 
   return (
-    <footer className="relative bg-[#05121F] text-white overflow-hidden">
+    <footer className="relative bg-srikem-deep text-white overflow-hidden">
       {/* Top Editorial CTA Band (removed expensive blur layers for crisp Lighthouse perf) */}
       <div className="relative z-10 border-b border-white/10">
         <div className="mx-auto max-w-7xl px-6 lg:px-10 py-16 lg:py-20 flex flex-col lg:flex-row lg:items-end justify-between gap-10">
@@ -37,14 +37,14 @@ export function Footer() {
           <div className="flex flex-wrap items-center gap-4 shrink-0">
             <Link
               href="/contact#enquiry"
-              className="group inline-flex items-center gap-3 bg-srikem-gold text-srikem-navy px-7 py-4 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-white"
+              className="group inline-flex items-center gap-3 rounded-full bg-srikem-gold text-srikem-navy px-7 py-4 text-sm font-semibold tracking-wide transition-all duration-300 hover:bg-white"
             >
               <span>Request a Quote</span>
               <ArrowUpRight className="w-4 h-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
             <Link
               href="/products"
-              className="inline-flex items-center gap-2 border border-white/20 px-6 py-4 text-sm font-medium text-white hover:border-srikem-gold hover:text-srikem-gold transition-colors"
+              className="inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-4 text-sm font-medium text-white hover:border-srikem-gold hover:text-srikem-gold transition-colors"
             >
               <span>Browse Catalogue</span>
             </Link>
