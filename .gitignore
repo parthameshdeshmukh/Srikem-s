@@ -4,6 +4,9 @@ eps-301-redirects/
 # Local test suite (kept locally per project setup)
 tests/
 
+# Local n8n hiring UI test project (kept locally, not tracked in Git)
+hiring-ui-test/
+
 # Dependencies
 node_modules/
 srikem-web/node_modules/

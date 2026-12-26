@@ -1,0 +1,35 @@
+1. Built on our founder’s 42+ years in the pharmaceutical industry.
+
+2. Maharashtra Pollution Control Board (MPCB)
+
+3. Instead of local FDA - Write the actual statutory term  - State Licensing Authority (SLA)
+
+4. Founded by Mr. S. Srinivasan
+
+5. There are more hyphen used make it proper some times feel unessary
+
+6. About section;
+Srikem Laboratories was founded in 1994 by Mr. Srinivasan, who brings more than 42 years of experience in the pharmaceutical industry. We manufacture Active Pharmaceutical Ingredients (APIs) for pharmaceutical companies across India and in more than 40 countries.
+Our range is strongest in antihistamines, alongside antifungal, dermatology and other specialty APIs. Depending on the product, we supply to BP, EP, IP, USP and JP specifications, or to in-house specifications where a customer needs them.
+Everything is made at our multi-purpose plant at MIDC Taloja, Navi Mumbai. Our DSIR-approved R&D facility develops and refines our processes, and we also take on custom and toll manufacturing.
+Our quality systems follow cGMP and are aligned with ICH Q7. Every batch is traceable and tested against its specification before release.
+Looking for an API, or a partner to make one? Talk to our team. (BOLD)
+
+7. Three Decades of API Manufacturing. Rooted in Chemistry. Trusted Across Borders. ( remove precision part from the landing page) or just leave three decades of API Manufacturing basis on how it will fit on phones as well
+
+8. Molecule to Supply
+
+How we take chemistry from R&D to reliable supply.
+XXX(Hover or click each stage to)XXX follow how Srikem Laboratories develops, manufactures, verifies, and delivers pharmaceutical ingredients.
+XXX(Integrated Capabilities
+Infrastructure built for precision & scale.)XXX
+What We Do
+Development, manufacturing and quality, under one team.
+
+9. Global Presence at home page 
+add this - Serving pharmaceutical markets across 40+ countries.
+Headquartered in Mumbai, with manufacturing at MIDC Taloja, Srikem Laboratories supplies Active Pharmaceutical Ingredients to partners around the world.
+Select a region on the map to learn more.
+
+10. Make header for Product page : Find the API you need, in the grade you need
+

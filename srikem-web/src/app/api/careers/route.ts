@@ -77,10 +77,16 @@ export async function POST(request: Request) {
     ).trim();
 
     if (!smtpUser || !smtpPass) {
+      const missing = [
+        !smtpUser ? "SMTP_USER" : null,
+        !smtpPass ? "SMTP_PASS" : null,
+      ]
+        .filter(Boolean)
+        .join(", ");
+      const envContext = process.env.VERCEL_ENV || "local";
       return NextResponse.json(
         {
-          error:
-            "Email service is not configured yet. Set SMTP_USER and SMTP_PASS in .env.local.",
+          error: `Email service is not configured (${envContext}): missing ${missing}. Set them in Vercel Environment Variables and redeploy (or in .env.local and restart the dev server).`,
         },
         { status: 500 }
       );
