@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
-import { Mail, ArrowUpRight, Factory, FlaskConical, ShieldCheck, Globe2 } from "lucide-react";
+import { Factory, FlaskConical, ShieldCheck, Globe2 } from "lucide-react";
 import { companyInfo } from "@/data/company";
 import { careerDepartments } from "@/data/knowledge";
+import { CareerApplicationForm } from "@/components/CareerApplicationForm";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
@@ -76,51 +77,10 @@ export default function CareersPage() {
         </div>
       </section>
 
-      {/* Simple Resume Submission */}
-      <section className="bg-canvas py-20 lg:py-28">
+      {/* Application Form */}
+      <section id="apply" className="bg-canvas py-20 lg:py-28">
         <div className="mx-auto max-w-4xl px-6 lg:px-10">
-          <div className="rounded-3xl bg-white border border-border-hairline p-10 lg:p-14 text-center space-y-7 shadow-[0_20px_60px_rgba(6,22,38,0.05)]">
-            <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-srikem-blue-soft text-srikem-blue mx-auto">
-              <Mail className="w-6 h-6" />
-            </div>
-            <div className="space-y-3">
-              <h2 className="font-display text-2xl sm:text-3xl font-semibold text-srikem-navy">
-                Submit Your Resume Directly
-              </h2>
-              <p className="text-base text-muted leading-relaxed max-w-xl mx-auto">
-                Srikem Laboratories welcomes resumes and work profiles from
-                qualified professionals across manufacturing, R&amp;D, quality,
-                and corporate functions. Email your CV directly with your area
-                of specialization in the subject line.
-              </p>
-            </div>
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 text-left text-xs bg-canvas rounded-2xl p-6 max-w-2xl mx-auto">
-              <div>
-                <p className="font-mono font-bold text-srikem-blue">01</p>
-                <p className="font-semibold text-srikem-navy mt-1">Email Your CV</p>
-                <p className="text-muted mt-0.5">Send PDF resume to info@srikem.com</p>
-              </div>
-              <div>
-                <p className="font-mono font-bold text-srikem-blue">02</p>
-                <p className="font-semibold text-srikem-navy mt-1">Team Review</p>
-                <p className="text-muted mt-0.5">Shared with the relevant department head</p>
-              </div>
-              <div>
-                <p className="font-mono font-bold text-srikem-blue">03</p>
-                <p className="font-semibold text-srikem-navy mt-1">Direct Outreach</p>
-                <p className="text-muted mt-0.5">Shortlisted profiles are contacted directly</p>
-              </div>
-            </div>
-            <div>
-              <a
-                href={`mailto:${companyInfo.emails.info}?subject=Career%20Application%20-%20Srikem%20Laboratories`}
-                className="group inline-flex items-center gap-2 rounded-full bg-srikem-blue text-white px-8 py-4 text-sm font-semibold hover:bg-srikem-navy transition-colors"
-              >
-                <span>Email {companyInfo.emails.info}</span>
-                <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-              </a>
-            </div>
-          </div>
+          <CareerApplicationForm />
         </div>
       </section>
     </div>

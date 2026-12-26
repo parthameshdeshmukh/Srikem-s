@@ -28,7 +28,7 @@ export function Footer() {
             <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight leading-[1.08]">
               Ready to source{" "}
               <span className="font-editorial italic font-normal text-srikem-gold">
-                high-purity APIs
+                high-quality APIs
               </span>{" "}
               with dependable timelines?
             </h2>
